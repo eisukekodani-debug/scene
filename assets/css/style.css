@@ -1480,6 +1480,7 @@ body { letter-spacing: 0.03em; }
 .breakfast-stay { display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: start; margin-top: 72px; padding-top: 48px; border-top: 1px solid rgba(245, 243, 238, 0.1); }
 .breakfast-stay .room-name { margin-top: 0; }
 .breakfast-stay .room-spec { max-width: 760px; }
+.breakfast-stay .room-spec span { text-wrap: pretty; }
 @media (max-width: 768px) { .breakfast-stay { grid-template-columns: 1fr; gap: 20px; } }
 .breakfast-photo { margin: 0; width: 220px; max-width: 100%; }
 .breakfast-photo img { display: block; width: 100%; height: auto; }
