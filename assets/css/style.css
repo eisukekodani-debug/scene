@@ -1476,6 +1476,15 @@ body { letter-spacing: 0.03em; }
 .course-reserve { border-left: none; padding-left: 0; font-family: var(--font-serif); font-size: 15px; }
 .course-block p, .course-detail { text-wrap: pretty; }
 
+/* ご宿泊の方の朝食（客室欄・館内設備の手前） */
+.breakfast-stay { display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: start; margin-top: 72px; padding-top: 48px; border-top: 1px solid rgba(245, 243, 238, 0.1); }
+.breakfast-stay .room-name { margin-top: 0; }
+.breakfast-stay .room-spec { max-width: 760px; }
+@media (max-width: 768px) { .breakfast-stay { grid-template-columns: 1fr; gap: 20px; } }
+.breakfast-photo { margin: 0; width: 220px; max-width: 100%; }
+.breakfast-photo img { display: block; width: 100%; height: auto; }
+.breakfast-photo figcaption { margin-top: 6px; font-family: var(--font-hand); font-size: 12px; color: var(--text-muted); }
+
 /* お品書きのカード（手書き風の書体を変数に寄せる） */
 .menu-heading, .menu-season, .menu-item dt, .menu-tag, .menu-note { font-family: var(--font-hand); }
 
