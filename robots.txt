@@ -1,4 +1,4 @@
-# Scène (scene-daisen.com) robots.txt
+# scène | Restaurant & Stay (scene-daisen.com) robots.txt
 # Public site: https://scene-daisen.com/
 
 User-agent: *

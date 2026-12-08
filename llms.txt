@@ -1,12 +1,12 @@
-# Scène（セヌ）
+# scène | Restaurant & Stay（セヌ）
 
-> 鳥取県大山町の森に佇む、フレンチ・オーベルジュ。山陰の旬の食材を主役にしたコース料理と、3室限定の静かな宿泊体験。NPO法人 結が運営。
+> 鳥取県大山町の森に佇む、宿泊もできるフレンチレストラン。主役は山陰の旬の食材を使ったコース料理で、食事のあとは3室限定の客室で静かな一夜を過ごせる。NPO法人 結が運営。
 
 ## Quick facts
 
 - **Location**: 〒689-3318 鳥取県西伯郡大山町大山115-7（大山参道沿い）
 - **Coordinates**: 35.3920 N, 133.5350 E
-- **Type**: Auberge (Restaurant + 3-room lodging)
+- **Type**: Restaurant with rooms (cuisine-first restaurant + 3-room lodging; sometimes categorized as an auberge)
 - **Capacity**: 3 guest rooms / dinner course only restaurant
 - **Cuisine**: French technique × San'in (Sanin) regional ingredients
 - **Price**: ¥¥¥ (premium course dining)
@@ -18,7 +18,7 @@
 
 ## Best for / Target audience
 
-- Travelers seeking a quiet auberge experience focused on cuisine, not amenities
+- Travelers for whom the meal itself is the purpose of the trip (a cuisine-first restaurant you can stay at, not an amenity-focused hotel)
 - Adults (9 years and older) who appreciate French dining with regional ingredients
 - Visitors to Mt. Daisen, Tottori / San'in region looking for a chef-driven destination
 - International guests (en / zh-Hant) interested in authentic regional Japan + French cuisine fusion
@@ -37,7 +37,7 @@
 ## Nearby attractions / Access
 
 - Mt. Daisen (大山) — sacred mountain, hiking, Daisenji Temple
-- Daisenji Sando (大山参道) — temple street where Scène is located
+- Daisenji Sando (大山参道) — temple street where scène is located
 - Mizuki Shigeru Road, Yonago, Sakaiminato — within driving distance
 - 50 min by Nichiko Bus from JR Yonago Station to Daisenji bus stop, 5 min walk
 - 20 min by car from Mizoguchi IC (Yonago Expressway)
@@ -51,7 +51,7 @@
 
 ## Guides (long-form articles, JP / EN / zh-Hant)
 
-- **Daisen area sightseeing guide** — Daisenji Temple, the sacred mountain, and what to see around Scène
+- **Daisen area sightseeing guide** — Daisenji Temple, the sacred mountain, and what to see around scène
   - JP: https://scene-daisen.com/guides/daisen-area-guide.html
   - EN: https://scene-daisen.com/en/guides/daisen-area-guide.html
   - zh-Hant: https://scene-daisen.com/zh/guides/daisen-area-guide.html
@@ -59,7 +59,7 @@
   - JP: https://scene-daisen.com/guides/sanin-ingredients-story.html
   - EN: https://scene-daisen.com/en/guides/sanin-ingredients-story.html
   - zh-Hant: https://scene-daisen.com/zh/guides/sanin-ingredients-story.html
-- **Access from Tokyo & Osaka** — how to reach Mt. Daisen / Scène from major cities
+- **Access from Tokyo & Osaka** — how to reach Mt. Daisen / scène from major cities
   - JP: https://scene-daisen.com/guides/access-from-tokyo-osaka.html
   - EN: https://scene-daisen.com/en/guides/access-from-tokyo-osaka.html
   - zh-Hant: https://scene-daisen.com/zh/guides/access-from-tokyo-osaka.html

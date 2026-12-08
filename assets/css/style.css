@@ -1529,3 +1529,25 @@ button.list-row:hover, .list-row:hover { padding-left: 0; }
 .cta-main { font-size: 13px; letter-spacing: 0.06em; }
 .cta-fixed { box-shadow: none !important; backdrop-filter: none; -webkit-backdrop-filter: none; }
 .cta-fixed:hover { transform: none; }
+
+/* ===== 店名の組み（scène ＋ Restaurant & Stay）2026-12 ===== */
+.sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.name-tag {
+    display: block;
+    font-family: var(--font-display); font-style: normal; font-weight: 400;
+    text-transform: none;
+    font-size: 13px; letter-spacing: 0.22em; line-height: 1.4;
+    margin-top: 0.7em;
+    color: var(--text-soft);
+}
+.hero-main .name-tag { font-size: clamp(14px, 1.6vw, 22px); margin-top: 0.5em; padding-left: 0.2em; }
+.footer-brand .name-tag { font-size: 11px; margin-top: 0.5em; }
+.nowrap { white-space: nowrap; }
+.article-lead, .legal-lead { text-wrap: pretty; }
+@media (max-width: 768px) {
+    .footer-nav { flex-wrap: wrap; gap: 10px 22px; }
+    .footer-nav a { white-space: nowrap; }
+}
