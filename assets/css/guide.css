@@ -188,9 +188,26 @@ html[lang="en"] .lm-sakai .st>span{left:-44px}
 html[lang="en"] .lm-sakai .chok>span{top:8px}
 html[lang="en"] .lm-sakai .rd>span{font-size:0;left:-62px;bottom:12px}
 html[lang="en"] .lm-sakai .pt[style*="--sx:45.67%"]>span{top:2px}
-html[lang="en"] .lm-area a[href="#mitsukue"]>span{left:auto;right:9px;text-align:right}
+
 html[lang="en"] .lm-yonago .pt[style*="--sx:85.5%"]>span{left:auto;right:-6px;top:8px}
 }
 
 /* 日本語版スマホ：境港の地図の文字の重なりを解消 */
 @media(max-width:700px){html[lang="ja"] .lm-sakai .pt[style*="--sx:45.67%"]>span{top:2px}html[lang="ja"] .lm-sakai .chok>span{top:8px}}
+/* 鍵掛峠と木谷沢渓流 */
+.lm-area .ku>span{top:-30px}
+.lm-area .kd>span{top:0}
+.g-sub .d{display:grid;grid-template-columns:auto 1fr;column-gap:1.2em;margin:18px 0 0}
+.g-sub .d dd{margin:0 0 6px}
+.g-map.lm-kagi .kagi2>span{top:-8px}
+.g-map.lm-kagi .dn>span{left:18px;top:-9px}
+@media(max-width:700px){
+.lm-area .ku>span{left:auto;right:9px;top:-3px;text-align:right}
+.lm-area .kd>span{left:auto;right:2px;top:13px;text-align:right}
+html[lang="ja"] .lm-area .ku>span{top:-9px}
+html[lang="ja"] .lm-area .kd>span{right:4px;top:7px}
+html[lang="en"] .g-list{grid-template-columns:1fr}
+.g-map.lm-kagi .kagi2>span{top:-5px}
+.g-map.lm-kagi .dn>span{left:12px;top:-9px}
+html[lang="en"] .lm-kagi .dn>span{white-space:normal;width:84px}
+}
