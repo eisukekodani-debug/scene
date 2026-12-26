@@ -34,7 +34,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Noto+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Noto+Sans:wght@300;400;500&family=Zen+Kaku+Gothic+Antique:wght@500;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="icon" href="../../assets/images/favicon.png">
@@ -91,165 +91,7 @@
         ]
     }
     </script>
-
-    <style>
-        /* ── Scene Design System — Article (EN) ── */
-        .vertical-mark {
-            position: fixed; left: 28px; top: 50%; transform: translateY(-50%);
-            writing-mode: vertical-rl; font-family: var(--font-display); font-size: 10px;
-            letter-spacing: 0.3em; color: var(--text-muted); opacity: 0.45;
-            font-style: italic; pointer-events: none; z-index: 80;
-        }
-        .article-wrap {
-            position: relative; max-width: 760px; margin: 0 auto;
-            padding: 140px 48px 120px;
-        }
-        .article-eyebrow {
-            font-family: var(--font-display); font-style: italic; font-size: 11px;
-            letter-spacing: 0.5em; color: var(--accent-warm); text-transform: uppercase;
-            margin-bottom: 24px; display: block;
-        }
-        .article-wrap h1 {
-            font-family: var(--font-display); font-size: clamp(40px, 6vw, 64px);
-            font-weight: 400; letter-spacing: 0.04em; color: var(--text-main);
-            line-height: 1.2; margin: 0 0 28px;
-        }
-        .article-meta {
-            font-family: var(--font-display); font-style: italic; font-size: 13px;
-            color: var(--text-muted); letter-spacing: 0.1em; margin-bottom: 56px;
-        }
-        .article-lead {
-            font-family: var(--font-display); font-size: 16px; line-height: 1.9;
-            letter-spacing: 0.04em; color: var(--text-soft);
-        }
-        .article-lead-hairline {
-            display: block; width: 48px; height: 1px;
-            background: var(--accent-warm); margin: 40px 0 72px;
-        }
-        .section-label {
-            display: inline-flex; align-items: center; gap: 16px;
-            font-family: var(--font-display); font-style: italic; font-size: 11px;
-            letter-spacing: 0.32em; color: var(--text-muted); text-transform: uppercase;
-            margin-bottom: 20px;
-        }
-        .section-label::before {
-            content: ''; display: inline-block; width: 40px; height: 1px;
-            background: var(--accent-warm); opacity: 0.7;
-        }
-        .article-wrap h2 {
-            font-family: var(--font-display); font-size: 22px; font-weight: 400;
-            letter-spacing: 0.06em; color: var(--text-main); margin: 0 0 24px;
-        }
-        .article-wrap h3 {
-            font-family: var(--font-display); font-size: 15px; font-weight: 400;
-            letter-spacing: 0.1em; color: var(--accent-warm); margin: 40px 0 16px;
-            text-transform: uppercase;
-        }
-        .article-wrap p {
-            font-family: var(--font-display); font-size: 15px; line-height: 2.0;
-            letter-spacing: 0.03em; color: var(--text-soft); margin: 0 0 24px;
-        }
-        .article-section { margin-bottom: 72px; }
-        .article-wrap blockquote {
-            position: relative; padding-left: 28px; margin: 32px 0;
-            font-family: var(--font-display); font-style: italic; font-size: 15px;
-            line-height: 2; color: var(--text-soft);
-        }
-        .article-wrap blockquote::before {
-            content: ''; position: absolute; left: 0; top: 4px; bottom: 4px;
-            width: 1px; background: var(--accent-warm);
-        }
-        .info-box {
-            background: rgba(216,201,163,0.06); border: 1px solid rgba(216,201,163,0.2);
-            padding: 20px 24px; margin: 24px 0;
-        }
-        .info-box p { margin: 0; font-size: 13px; }
-        .info-label {
-            font-family: var(--font-display); font-size: 10px; letter-spacing: 0.3em;
-            color: var(--accent-warm); font-weight: 600; margin-bottom: 8px;
-            text-transform: uppercase; display: block;
-        }
-        .ingredient-row {
-            display: flex; gap: 24px; margin: 28px 0; align-items: flex-start;
-        }
-        .ingredient-num {
-            font-family: var(--font-display); font-size: 2.4rem;
-            color: rgba(216,201,163,0.3); line-height: 1; min-width: 48px; text-align: center;
-        }
-        .ingredient-body h4 {
-            font-family: var(--font-display); font-size: 15px; font-weight: 400;
-            color: var(--text-main); margin: 0 0 6px; letter-spacing: 0.06em;
-        }
-        .ingredient-body p {
-            font-size: 13px; color: var(--text-muted); margin: 0; line-height: 1.9;
-        }
-        .season-tag {
-            display: inline-block; font-family: var(--font-display); font-size: 10px;
-            letter-spacing: 0.2em; color: var(--accent-warm);
-            border: 1px solid rgba(216,201,163,0.35); padding: 2px 10px;
-            margin-bottom: 8px; text-transform: uppercase;
-        }
-        .article-cta {
-            border: 1px solid var(--border-strong); padding: 52px 48px; text-align: center;
-            margin-top: 80px; background: rgba(216,201,163,0.04);
-        }
-        .article-cta h2 {
-            font-family: var(--font-display); font-size: 28px; font-weight: 400;
-            color: var(--text-main); margin-bottom: 16px; letter-spacing: 0.04em;
-        }
-        .article-cta p { font-size: 14px; color: var(--text-muted); margin-bottom: 32px; }
-        .article-cta .btn-outline {
-            display: inline-block; border: 1px solid var(--accent-warm);
-            color: var(--accent-warm); font-family: var(--font-display); font-size: 12px;
-            letter-spacing: 0.2em; padding: 14px 40px; text-decoration: none;
-            text-transform: uppercase; transition: background 0.3s, color 0.3s; margin: 8px;
-        }
-        .article-cta .btn-outline:hover { background: var(--accent-warm); color: var(--bg-color); }
-        .related-guides { margin-top: 80px; border-top: 1px solid var(--border-subtle); padding-top: 48px; }
-        .related-guides-label {
-            font-family: var(--font-display); font-style: italic; font-size: 11px;
-            letter-spacing: 0.4em; color: var(--text-muted); text-transform: uppercase;
-            margin-bottom: 32px;
-        }
-        .related-guides-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-        .related-guide-card {
-            border: 1px solid var(--border-subtle); padding: 28px 24px;
-            text-decoration: none; display: block; transition: border-color 0.3s;
-        }
-        .related-guide-card:hover { border-color: var(--accent-warm); }
-        .related-guide-card .rg-eyebrow {
-            font-family: var(--font-display); font-style: italic; font-size: 10px;
-            letter-spacing: 0.3em; color: var(--accent-warm); display: block; margin-bottom: 10px;
-        }
-        .related-guide-card .rg-title {
-            font-family: var(--font-display); font-size: 15px; color: var(--text-main); line-height: 1.5;
-        }
-        .lang-links {
-            margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--border-subtle);
-            font-family: var(--font-display); font-size: 11px; letter-spacing: 0.2em;
-            color: var(--text-muted); text-transform: uppercase;
-        }
-        .lang-links a {
-            color: var(--text-muted); text-decoration: none; margin: 0 12px; transition: color 0.3s;
-        }
-        .lang-links a:hover, .lang-links a.lang-active { color: var(--accent-warm); }
-        .footer { margin-top: 0; }
-        .breadcrumb {
-            font-family: var(--font-display); font-size: 11px; letter-spacing: 0.15em;
-            color: var(--text-muted); padding: 20px 0; margin-bottom: 0;
-        }
-        .breadcrumb a { color: var(--text-muted); text-decoration: none; }
-        .breadcrumb a:hover { color: var(--accent-warm); }
-        .breadcrumb span { margin: 0 8px; opacity: 0.5; }
-        @media (max-width: 900px) {
-            .article-wrap { padding: 120px 24px 100px; }
-            .vertical-mark { display: none; }
-            .related-guides-grid { grid-template-columns: 1fr; }
-            .ingredient-row { flex-direction: column; gap: 12px; }
-        }
-        .article-wrap p a { color: var(--accent-warm); border-bottom: 1px solid rgba(216,201,163,0.35); padding-bottom: 1px; }
-        @media (max-width: 600px) { .article-wrap th, .article-wrap td { padding-left: 7px; padding-right: 7px; } }
-    </style>
+    <link rel="stylesheet" href="../../assets/css/guide.css">
 
     <!-- ===== HM Analytics START =====
       GA4 (G-VFZ2G0VZPV) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
@@ -387,167 +229,21 @@
         </div>
     </nav>
 
-    <main>
-        <div class="vertical-mark">scène — San'in Ingredients</div>
-
-        <div class="article-wrap">
-            <nav class="breadcrumb" aria-label="Breadcrumb">
-                <a href="../../index.en.html">Home</a>
-                <span>/</span>
-                <a href="../guides/">Guides</a>
-                <span>/</span>
-                San'in Ingredients Story
-            </nav>
-
-            <span class="article-eyebrow">— Ingredients</span>
-            <h1>San'in Ingredients Story</h1>
-            <p class="article-meta">Oki Rock Oysters · Lake Shinji Clams · Kisuki Dairy · Daisen Vegetables &nbsp;·&nbsp; Updated December 26, 2026</p>
-
-            <p class="article-lead">
-                scène has no fixed menu. The course changes with the ingredients we come across at the time. This article introduces some of the San'in ingredients that may appear in the course, with notes on where they come from: Oki rock oysters, Lake Shinji clams, Kisuki Dairy 木次乳業 cheese, Daisen vegetables, and seafood from the Sea of Japan.
-            </p>
-            <span class="article-lead-hairline"></span>
-
-            <div class="article-section">
-                <div class="section-label">01 / Oyster</div>
-                <h2>Oki Rock Oysters 隠岐の岩牡蠣 — In Season from Spring to Summer</h2>
-                <p>
-                    While Pacific oysters are a winter food in Japan, rock oysters (<em>Crassostrea nippona</em>) fill out before spawning and are in season from spring to summer. They are also called "summer oysters." Farming first succeeded in Nishinoshima Town in the Oki Islands in 1992, and they are now raised in the seas around Oki and Izumo.
-                </p>
-                <p>
-                    Young oysters attached to shells are hung from ropes in the sea, and take three to four years to reach shipping size.
-                </p>
-                <div class="info-box">
-                    <span class="info-label">Producer Profile</span>
-                    <p>Origin: Oki Islands, Shimane Prefecture &nbsp;|&nbsp; Season: spring to summer (the Haruka 春香 brand from Ama Town is shipped for eating raw from March to May)</p>
-                </div>
-            </div>
-
-            <div class="article-section">
-                <div class="section-label">02 / Clam</div>
-                <h2>Lake Shinji Clams 宍道湖のシジミ — From a Lake Where Fresh and Salt Water Meet</h2>
-                <p>
-                    Lake Shinji 宍道湖, in eastern Shimane Prefecture, is a brackish lake where fresh water and seawater mix. At about 79 km², it is the seventh-largest lake in Japan and the third-largest brackish lake. Its catch of Yamato shijimi clams (<em>Corbicula japonica</em>) is said to be the largest in the country.
-                </p>
-                <p>
-                    In scène's autumn 2026 course, the consommé served with the conger eel is made with a broth of conger eel and shijimi clams.
-                </p>
-            </div>
-
-            <div class="article-section">
-                <div class="section-label">03 / Cheese</div>
-                <h2>Kisuki Dairy 木次乳業 — A Cheesemaker in Unnan, Shimane</h2>
-                <p>
-                    Kisuki Dairy is based in Unnan City, Shimane Prefecture. It was founded in 1962, and in 1978 it became the first company in Japan to bring low-temperature pasteurized milk to the general market.
-                </p>
-                <p>
-                    Its cheeses include camembert, gouda, provolone, and mozzarella. They sometimes appear in scène's course.
-                </p>
-                <div class="info-box">
-                    <span class="info-label">Producer Profile</span>
-                    <p>Address: 228-2 Higashi-Hinobori, Kisuki-cho, Unnan City, Shimane Prefecture &nbsp;|&nbsp; Founded: 1962 &nbsp;|&nbsp; Main products: pasteurized milk, cheese, yogurt</p>
-                </div>
-            </div>
-
-            <div class="article-section">
-                <div class="section-label">04 / Vegetables</div>
-                <h2>Daisen Vegetables &amp; Mushrooms 大山の野菜 — From the Fields and Forests</h2>
-                <p>
-                    The fields at the foot of Mt. Daisen have well-drained volcanic soil that is rich in organic matter.
-                </p>
-
-                <div class="ingredient-row">
-                    <div class="ingredient-num">01</div>
-                    <div class="ingredient-body">
-                        <span class="season-tag">Autumn – Early Summer</span>
-                        <h4>Daisen Broccoli</h4>
-                        <p>A specialty of the Daisen area, registered under Japan's Geographical Indication (GI) system in 2018. It is known for its sweetness and mild taste, and is shipped almost all year except in midsummer.</p>
-                    </div>
-                </div>
-
-                <div class="ingredient-row">
-                    <div class="ingredient-num">02</div>
-                    <div class="ingredient-body">
-                        <span class="season-tag">Daily Harvest</span>
-                        <h4>Vegetables &amp; Herbs from Sakata Farm</h4>
-                        <p>Vegetables and herbs harvested at Sakata Farm in Daisen Town. They change from day to day, so the dish has no fixed form.</p>
-                    </div>
-                </div>
-
-                <div class="ingredient-row">
-                    <div class="ingredient-num">03</div>
-                    <div class="ingredient-body">
-                        <span class="season-tag">Autumn</span>
-                        <h4>Log-Grown Mushrooms</h4>
-                        <p>The autumn 2026 course includes Daisen Okowa, a steamed sticky rice dish with log-grown mushrooms and snow crab scented over a wood fire.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="article-section">
-                <div class="section-label">05 / Seafood</div>
-                <h2>Seafood from the Sea of Japan 日本海の魚介 — Our Autumn Dishes and the Catch at Sakaiminato</h2>
-                <p>
-                    scène's autumn 2026 course uses whelk, conger eel, horse mackerel, and snow crab. Here are some of the other well-known catches landed at San'in ports.
-                </p>
-
-                <h3>Bluefin Tuna &amp; Red Snow Crab at Sakaiminato</h3>
-                <p>
-                    Sakaiminato 境港, in Tottori Prefecture, is one of the main fishing ports on the Sea of Japan. Bluefin tuna, caught by purse seine in the western Sea of Japan, is the fish the port is known for in summer. Landings of red snow crab 紅ズワイガニ are the largest in Japan. The season runs from September to June, and the crabs are caught in pots at depths of more than 800 m.
-                </p>
-
-                <h3>Nodoguro ノドグロ</h3>
-                <p>
-                    Nodoguro (blackthroat seaperch) is named for the black inside of its throat. It is a prized fish known for its rich fat, and is caught mainly by bottom trawling.
-                </p>
-            </div>
-
-            <div class="article-section">
-                <div class="section-label">06 / Sake &amp; Beer</div>
-                <h2>Local Sake &amp; Beer — Makers of the San'in Region</h2>
-
-                <h3>Sake from Tottori and Shimane</h3>
-                <p>
-                    Chiyomusubi Sake Brewery 千代むすび酒造, in Sakaiminato City, makes sake with Goriki 強力, a rice variety native to Tottori. Kumezakura Sake Brewery 久米桜酒造, in Hoki Town, brews with groundwater from Mt. Daisen. Itakura Sake Brewery 板倉酒造, in Izumo City, Shimane, makes <span class="nowrap">Tenon 天穏.</span>
-                </p>
-
-                <h3>Oku-Daisen Water &amp; Daisen G Beer</h3>
-                <p>
-                    Kofu Town 江府町, at the southern foot of Mt. Daisen, is the source of Suntory Tennensui Oku-Daisen mineral water. In Hoki Town, Kumezakura Brewing makes Daisen G Beer 大山Gビール with groundwater from Mt. Daisen.
-                </p>
-            </div>
-
-            <div class="article-cta">
-                <h2>Taste the Story at scène</h2>
-                <p>
-                    Every course at scène is a chapter in the San'in ingredient story. Reserve a table — or a room — and experience it in the forest where it all begins.
-                </p>
-                <a href="https://airhost128803.airhost.co/en" target="_blank" rel="noopener" class="btn-outline">Check Room Availability</a>
-                <a href="../../index.en.html#cuisine" class="btn-outline">See Our Cuisine</a>
-            </div>
-
-            <div class="related-guides">
-                <p class="related-guides-label">More Guides</p>
-                <div class="related-guides-grid">
-                    <a href="daisen-area-guide.html" class="related-guide-card">
-                        <span class="rg-eyebrow">— Area Guide</span>
-                        <span class="rg-title">Complete Guide to Sightseeing Around Mt. Daisen 大山</span>
-                    </a>
-                    <a href="access-from-tokyo-osaka.html" class="related-guide-card">
-                        <span class="rg-eyebrow">— Access</span>
-                        <span class="rg-title">How to Reach scène from Tokyo, Osaka &amp; International Airports</span>
-                    </a>
-                </div>
-            </div>
-
-            <div class="lang-links">
-                <span>Read in another language:</span>
-                <a href="../../guides/sanin-ingredients-story.html">日本語</a>
-                <a href="sanin-ingredients-story.html" class="lang-active">English</a>
-                <a href="../../zh/guides/sanin-ingredients-story.html">繁體中文</a>
-            </div>
-        </div>
-    </main>
+    <main class="g">
+<header class="g-head"><figure><img src="../../assets/images/guide/photo-vegetables.webp" alt="Summer vegetables on a plate: eggplant, cucumber, zucchini with flowers and more" style="object-position:55% 50%"></figure>
+<div class="g-hd"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.en.html">Home</a> <span>/</span> San'in ingredient stories</nav>
+<h1><span>San'in Ingredient</span><span>Stories</span></h1>
+<p class="g-lead">There is no fixed menu at scène: the course changes with the ingredients we come across. Here are some San'in ingredients we sometimes use, with where they come from.</p></div></header>
+<div class="g-paper">
+<div class="g-cols"><nav class="g-toc" aria-label="Contents"><ul><li><a href="#oyster">Oki rock oysters</a></li><li><a href="#clam">Lake Shinji clams</a></li><li><a href="#cheese">Kisuki Milk cheese</a></li><li><a href="#vegetables">Daisen vegetables and mushrooms</a></li><li><a href="#seafood">Sea of Japan seafood</a></li><li><a href="#sake">Local sake and beer</a></li></ul><div class="g-rsv"><a href="https://www.tablecheck.com/ja/scene-sanin" target="_blank" rel="noopener">Reserve dining</a><a href="https://airhost128803.airhost.co/en" target="_blank" rel="noopener">Check room availability</a></div></nav>
+<div class="g-main"><section class="g-map lm-food"><figure><div class="m"><picture><source media="(max-width:700px)" srcset="../../assets/images/guide/map-food-sp.svg" width="350" height="420"><img src="../../assets/images/guide/map-food-pc.svg" width="852" height="680" alt=""></picture><h2>Where the ingredients come from</h2><span class="sea" style="--x:15.42%;--y:56.03%;--sx:1.73%;--sy:55.98%">Sea of Japan</span><a class="pt no l oki" href=#oyster style="--x:41.63%;--y:23.24%;--sx:40.85%;--sy:23.44%"><span><b>Oki</b>Rock oysters</span></a><a class="pt no r shin" href=#clam style="--x:38.01%;--y:78.8%;--sx:35.44%;--sy:78.58%"><span><b>Lake Shinji</b>Shijimi clams</span></a><a class="pt r" href=#cheese style="--x:35.68%;--y:93.78%;--sx:31.97%;--sy:93.45%"><span><b>Kisuki, Unnan City</b>Cheese</span></a><a class="pt no2 up" href=#seafood style="--x:53.05%;--y:71.09%;--sx:57.88%;--sy:70.93%"><span><b>Sakaiminato</b>Bluefin tuna, red snow crab, sake</span></a><a class="pt l" href=#sake style="--x:26.4%;--y:87.82%;--sx:18.13%;--sy:87.52%"><span><b>Izumo</b>Sake</span></a><div class="pt me solo" style="--x:70.2%;--y:84.22%;--sx:83.47%;--sy:83.96%"><span><b>scène</b></span></div><a class="pt no r dai" href=#vegetables style="--x:70.2%;--y:84.22%;--sx:83.47%;--sy:83.96%"><span><b>Foot of Mt. Daisen</b>Vegetables, mushrooms, sake, beer</span></a><span class="km" style="--w:12.35%;--sw:18.43%"><span>20km</span></span></div><figcaption>Map created by processing data from the GSI Vector Tile experiment (国土地理院ベクトルタイル提供実験).</figcaption></figure><ul class="g-list"><li><a href="#oyster">Oki<span>Rock oysters</span></a></li><li><a href="#clam">Lake Shinji<span>Shijimi clams</span></a></li><li><a href="#cheese">Unnan City<span>Cheese</span></a></li><li><a href="#vegetables">Mt. Daisen<span>Vegetables</span></a></li><li><a href="#seafood">Sakaiminato<span>Seafood</span></a></li><li><a href="#sake">San'in<span>Sake</span></a></li></ul></section><p class="g-checked s">Updated December 26, 2026</p><section class="g-s" id="oyster"><h2><span class="t">Oki rock oysters</span><small>In season spring to summer</small></h2><div class="g-w"><div><p>While Pacific oysters are a winter food, rock oysters plump up before spawning and peak from spring to summer. They are also called "summer oysters". Farming succeeded in Nishinoshima, Oki, in 1992, and they are now raised in the seas off Oki and Izumo.</p><p class="s">Young oysters attached to shells are hung on ropes in the sea and grown for three to four years until ready to ship.</p></div><dl class="d"><dt>Origin</dt><dd>Oki Islands, Shimane</dd><dt>Season</dt><dd>Spring to summer<br>Ama town's "Haruka" brand ships raw from March to May</dd><dt>Scientific name</dt><dd>Crassostrea nippona</dd></dl></div></section><section class="g-s" id="clam"><h2><span class="t">Lake Shinji clams</span><small>Said to have Japan's largest catch</small></h2><div class="g-w"><div><p>Lake Shinji in eastern Shimane is a brackish lake where fresh water and seawater mix. Its catch of yamato shijimi clams is said to be the largest in Japan.</p><p>In scène's autumn 2026 course, the consommé served with conger eel is made with conger eel and shijimi stock.</p></div><dl class="d"><dt>Area of Lake Shinji</dt><dd>About 79 km²<br>7th largest lake in Japan, 3rd among brackish lakes</dd></dl></div></section><section class="g-s" id="cheese"><h2><span class="t">Kisuki Milk cheese</span><small>Unnan City, Shimane</small></h2><div class="g-w"><div><p>Kisuki Milk is a dairy company in Unnan City, Shimane. Founded in 1962, in 1978 it became the first in Japan to sell low-temperature pasteurized milk on the general market.</p><p>It makes camembert, gouda, provolone, mozzarella and other cheeses, which sometimes appear in scène's courses.</p></div><dl class="d"><dt>Address</dt><dd>228-2 Higashihinobori, Kisuki-cho, Unnan City, Shimane</dd><dt>Main products</dt><dd>Pasteurized milk, cheese, yogurt</dd></dl></div></section><section class="g-s" id="vegetables"><h2><span class="t">Daisen vegetables and mushrooms</span><small>From the fields and forests of the foothills</small></h2><div class="g-w"><div><p class="s">The foot of Mt. Daisen has well-drained fields of kuroboku, a black volcanic soil rich in organic matter.</p><h3>Daisen broccoli</h3><p class="s">A specialty of the Daisen foothills, registered under Japan's Geographical Indication (GI) system in 2018. It is very sweet with little bitterness, and ships almost all year except midsummer.</p><h3>Sakata Farm vegetables and herbs</h3><p>Vegetables and herbs harvested at Sakata Farm in Daisen town. The produce changes daily, with no fixed form.</p><h3>Log-grown mushrooms</h3><p class="s">The "Daisen okowa" of the autumn 2026 course combines Matsuba crab, scented over a wood fire, with log-grown mushrooms.</p></div><dl class="d"><dt>Daisen broccoli</dt><dd>Autumn to early summer</dd><dt>Vegetables and herbs</dt><dd>The day's harvest</dd><dt>Log-grown mushrooms</dt><dd>Autumn</dd></dl></div></section><section class="g-s" id="seafood"><h2><span class="t">Sea of Japan seafood</span><small>Autumn dishes and Sakaiminato fish</small></h2><div class="g-w"><div><p>scène's autumn 2026 course uses ivory shell, conger eel, horse mackerel and Matsuba crab. Here are also some representative seafoods landed at San'in ports.</p><h3>Sakaiminato bluefin tuna and red snow crab</h3><p>Sakaiminato (Tottori) is a major fishing port on the Sea of Japan. Bluefin tuna, caught by purse seine in the western Sea of Japan, is the signature summer fish. Red snow crab landings are the largest in Japan; the crabs are caught with pots in water deeper than 800 m.</p><h3>Nodoguro (blackthroat seaperch)</h3><p>Named for the black inside of its throat, this prized fish is known for its rich fat. It is mainly caught by bottom trawl.</p></div><dl class="d"><dt>Bluefin tuna</dt><dd>Summer</dd><dt>Red snow crab season</dt><dd>September to June</dd></dl></div></section><section class="g-s" id="sake"><h2><span class="t">Local sake and beer</span><small>San'in makers</small></h2><div class="g-w"><div><h3>Sake of Tottori and Shimane</h3><p class="s">Chiyomusubi Shuzo in Sakaiminato makes sake with Goriki, a sake rice native to Tottori. Kumezakura Shuzo in Hoki brews with underground water from Mt. Daisen. Itakura Shuzo in Izumo, Shimane, makes "Tenon".</p><h3>Okudaisen water and Daisen G Beer</h3><p class="s">Kofu town, on the southern foot of Mt. Daisen, is the water source for "Suntory Tennensui Okudaisen". In Hoki town, Kumezakura Beer brews Daisen G Beer with underground water from Mt. Daisen.</p></div><dl class="d"><dt>Chiyomusubi Shuzo</dt><dd>Sakaiminato, Tottori</dd><dt>Kumezakura Shuzo and Kumezakura Beer</dt><dd>Hoki town, Tottori</dd><dt>Itakura Shuzo</dt><dd>Izumo City, Shimane</dd></dl></div></section></div></div>
+<section class="g-about"><figure><img src="../../assets/images/guide/photo-exterior.webp" alt="scène in daytime" loading="lazy"></figure><div><h2>About this article</h2>
+<p>scène | Restaurant &amp; Stay is a restaurant at 115-7 Daisen, Daisen-cho, Tottori, near the approach to Daisenji Temple. You can also stay overnight.</p><p>The course changes with the ingredients of the moment, so those in this article are not always included.</p></div></section>
+</div>
+<div class="g-end"><section><h2>San'in ingredients, in a scène course</h2><p>Our chef prepares San'in ingredients with French technique. Enjoy them in the forest of Daisen.</p><a class="g-btn is-main" href="../../index.en.html#cuisine">See the course menu</a><a class="g-btn" href="https://airhost128803.airhost.co/en" target="_blank" rel="noopener">Check room availability</a></section>
+<section><h2>Other guides</h2><ul><li><a href="daisen-area-guide.html">Places to visit around Daisen</a></li><li><a href="access-from-tokyo-osaka.html">Access from Tokyo, Osaka and abroad</a></li><li><a href="daisen-ski-2026-2027.html">Daisen Ski Area 2026-2027</a></li></ul>
+<p class="g-lang">Read in other languages<a href="../../guides/sanin-ingredients-story.html" lang="ja">日本語</a><a href="../../zh/guides/sanin-ingredients-story.html" lang="zh-Hant">繁體中文</a></p></section></div>
+</main>
 
     <footer class="footer">
         <div class="wrap footer-inner">

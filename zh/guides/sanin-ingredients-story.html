@@ -34,7 +34,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Zen+Kaku+Gothic+Antique:wght@500;700&family=Noto+Sans+TC:wght@500;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="icon" href="../../assets/images/favicon.png">
@@ -91,113 +91,7 @@
         ]
     }
     </script>
-
-    <style>
-        /* ── Scene Design System — Article (ZH) ── */
-        .vertical-mark {
-            position: fixed; left: 28px; top: 50%; transform: translateY(-50%);
-            writing-mode: vertical-rl; font-family: var(--font-display); font-size: 10px;
-            letter-spacing: 0.3em; color: var(--text-muted); opacity: 0.45;
-            font-style: italic; pointer-events: none; z-index: 80;
-        }
-        .article-wrap { position: relative; max-width: 760px; margin: 0 auto; padding: 140px 48px 120px; }
-        .article-eyebrow {
-            font-family: var(--font-display); font-style: italic; font-size: 11px;
-            letter-spacing: 0.5em; color: var(--accent-warm); text-transform: uppercase;
-            margin-bottom: 24px; display: block;
-        }
-        .article-wrap h1 {
-            font-family: 'Noto Sans TC', var(--font-display); font-size: clamp(32px, 5vw, 52px);
-            font-weight: 300; letter-spacing: 0.06em; color: var(--text-main);
-            line-height: 1.35; margin: 0 0 28px;
-        }
-        .article-meta {
-            font-family: var(--font-display); font-style: italic; font-size: 13px;
-            color: var(--text-muted); letter-spacing: 0.1em; margin-bottom: 56px;
-        }
-        .article-lead {
-            font-family: 'Noto Sans TC', sans-serif; font-size: 15px; line-height: 2.2;
-            letter-spacing: 0.05em; color: var(--text-soft);
-        }
-        .article-lead-hairline { display: block; width: 48px; height: 1px; background: var(--accent-warm); margin: 40px 0 72px; }
-        .section-label {
-            display: inline-flex; align-items: center; gap: 16px;
-            font-family: var(--font-display); font-style: italic; font-size: 11px;
-            letter-spacing: 0.32em; color: var(--text-muted); text-transform: uppercase; margin-bottom: 20px;
-        }
-        .section-label::before { content: ''; display: inline-block; width: 40px; height: 1px; background: var(--accent-warm); opacity: 0.7; }
-        .article-wrap h2 {
-            font-family: 'Noto Sans TC', sans-serif; font-size: 20px; font-weight: 400;
-            letter-spacing: 0.04em; color: var(--text-main); margin: 0 0 24px;
-        }
-        .article-wrap h3 {
-            font-family: 'Noto Sans TC', sans-serif; font-size: 14px; font-weight: 500;
-            letter-spacing: 0.08em; color: var(--accent-warm); margin: 40px 0 16px;
-        }
-        .article-wrap p {
-            font-family: 'Noto Sans TC', sans-serif; font-size: 14px; line-height: 2.2;
-            letter-spacing: 0.04em; color: var(--text-soft); margin: 0 0 24px;
-        }
-        .article-section { margin-bottom: 72px; }
-        .article-wrap blockquote {
-            position: relative; padding-left: 28px; margin: 32px 0;
-            font-family: 'Noto Sans TC', sans-serif; font-size: 14px; line-height: 2.2; color: var(--text-soft);
-        }
-        .article-wrap blockquote::before { content: ''; position: absolute; left: 0; top: 4px; bottom: 4px; width: 1px; background: var(--accent-warm); }
-        .info-box { background: rgba(216,201,163,0.06); border: 1px solid rgba(216,201,163,0.2); padding: 20px 24px; margin: 24px 0; }
-        .info-box p { margin: 0; font-size: 13px; }
-        .info-label {
-            font-family: 'Noto Sans TC', sans-serif; font-size: 11px; letter-spacing: 0.1em;
-            color: var(--accent-warm); font-weight: 500; margin-bottom: 8px; display: block;
-        }
-        .ingredient-row { display: flex; gap: 24px; margin: 28px 0; align-items: flex-start; }
-        .ingredient-num { font-family: var(--font-display); font-size: 2.4rem; color: rgba(216,201,163,0.3); line-height: 1; min-width: 48px; text-align: center; }
-        .ingredient-body h4 {
-            font-family: 'Noto Sans TC', sans-serif; font-size: 14px; font-weight: 500;
-            color: var(--text-main); margin: 0 0 6px; letter-spacing: 0.04em;
-        }
-        .ingredient-body p { font-size: 13px; color: var(--text-muted); margin: 0; line-height: 2; }
-        .season-tag {
-            display: inline-block; font-family: 'Noto Sans TC', sans-serif; font-size: 10px;
-            letter-spacing: 0.1em; color: var(--accent-warm);
-            border: 1px solid rgba(216,201,163,0.35); padding: 2px 10px; margin-bottom: 8px;
-        }
-        .article-cta {
-            border: 1px solid var(--border-strong); padding: 52px 48px; text-align: center;
-            margin-top: 80px; background: rgba(216,201,163,0.04);
-        }
-        .article-cta h2 { font-family: 'Noto Sans TC', sans-serif; font-size: 24px; font-weight: 300; color: var(--text-main); margin-bottom: 16px; }
-        .article-cta p { font-size: 14px; color: var(--text-muted); margin-bottom: 32px; }
-        .article-cta .btn-outline {
-            display: inline-block; border: 1px solid var(--accent-warm); color: var(--accent-warm);
-            font-family: 'Noto Sans TC', sans-serif; font-size: 13px; letter-spacing: 0.1em;
-            padding: 14px 40px; text-decoration: none; transition: background 0.3s, color 0.3s; margin: 8px;
-        }
-        .article-cta .btn-outline:hover { background: var(--accent-warm); color: var(--bg-color); }
-        .related-guides { margin-top: 80px; border-top: 1px solid var(--border-subtle); padding-top: 48px; }
-        .related-guides-label { font-family: var(--font-display); font-style: italic; font-size: 11px; letter-spacing: 0.4em; color: var(--text-muted); text-transform: uppercase; margin-bottom: 32px; }
-        .related-guides-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-        .related-guide-card { border: 1px solid var(--border-subtle); padding: 28px 24px; text-decoration: none; display: block; transition: border-color 0.3s; }
-        .related-guide-card:hover { border-color: var(--accent-warm); }
-        .related-guide-card .rg-eyebrow { font-family: var(--font-display); font-style: italic; font-size: 10px; letter-spacing: 0.3em; color: var(--accent-warm); display: block; margin-bottom: 10px; }
-        .related-guide-card .rg-title { font-family: 'Noto Sans TC', sans-serif; font-size: 14px; color: var(--text-main); line-height: 1.6; }
-        .lang-links { margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--border-subtle); font-family: 'Noto Sans TC', sans-serif; font-size: 12px; letter-spacing: 0.1em; color: var(--text-muted); }
-        .lang-links a { color: var(--text-muted); text-decoration: none; margin: 0 12px; transition: color 0.3s; }
-        .lang-links a:hover, .lang-links a.lang-active { color: var(--accent-warm); }
-        .footer { margin-top: 0; }
-        .breadcrumb { font-family: 'Noto Sans TC', sans-serif; font-size: 11px; letter-spacing: 0.08em; color: var(--text-muted); padding: 20px 0; margin-bottom: 0; }
-        .breadcrumb a { color: var(--text-muted); text-decoration: none; }
-        .breadcrumb a:hover { color: var(--accent-warm); }
-        .breadcrumb span { margin: 0 8px; opacity: 0.5; }
-        @media (max-width: 900px) {
-            .article-wrap { padding: 120px 24px 100px; }
-            .vertical-mark { display: none; }
-            .related-guides-grid { grid-template-columns: 1fr; }
-            .ingredient-row { flex-direction: column; gap: 12px; }
-        }
-        .article-wrap p a { color: var(--accent-warm); border-bottom: 1px solid rgba(216,201,163,0.35); padding-bottom: 1px; }
-        @media (max-width: 600px) { .article-wrap th, .article-wrap td { padding-left: 7px; padding-right: 7px; } }
-    </style>
+    <link rel="stylesheet" href="../../assets/css/guide.css">
 
     <!-- ===== HM Analytics START =====
       GA4 (G-VFZ2G0VZPV) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
@@ -335,167 +229,21 @@
         </div>
     </nav>
 
-    <main>
-        <div class="vertical-mark">scène — San'in Ingredients</div>
-
-        <div class="article-wrap">
-            <nav class="breadcrumb" aria-label="麵包屑導覽">
-                <a href="../../zh/index.html">首頁</a>
-                <span>/</span>
-                <a href="../guides/">旅遊指南</a>
-                <span>/</span>
-                山陰食材故事
-            </nav>
-
-            <span class="article-eyebrow">— Ingredients</span>
-            <h1>山陰食材故事</h1>
-            <p class="article-meta">隱岐岩牡蠣・宍道湖蜆・木次乳業・大山蔬菜・地酒 ・ 2026 年 12 月 26 日更新</p>
-
-            <p class="article-lead">
-                scène的套餐沒有固定菜單，內容隨當時遇見的食材而變化。本文介紹套餐中可能使用的山陰食材與其產地：隱岐岩牡蠣、宍道湖的蜆、木次乳業的乳酪、大山的蔬菜，以及<span class="phrase">日本海的海鮮。</span>
-            </p>
-            <span class="article-lead-hairline"></span>
-
-            <div class="article-section">
-                <div class="section-label">01 / Oyster</div>
-                <h2>隱岐岩牡蠣——<span class="phrase">產季為春季到夏季</span></h2>
-                <p>
-                    真牡蠣的產季在冬季，岩牡蠣（Crassostrea nippona）則在產卵前的春季到夏季最為飽滿，因此也稱為「夏牡蠣」。1992年在隱岐的西ノ島町養殖成功，現在於隱岐與出雲的海域養殖。
-                </p>
-                <p>
-                    養殖時，將附著在貝殼上的幼貝以繩索吊掛於海中，花費3至4年培育至可出貨的大小。
-                </p>
-                <div class="info-box">
-                    <span class="info-label">產地資訊</span>
-                    <p>產地：島根縣隱岐諸島　產季：春季到夏季（海士町的品牌「春香」，生食用的出貨期為3至5月）</p>
-                </div>
-            </div>
-
-            <div class="article-section">
-                <div class="section-label">02 / Clam</div>
-                <h2>宍道湖的蜆——<span class="phrase">來自淡水與海水交會的湖泊</span></h2>
-                <p>
-                    宍道湖（しんじこ）位於島根縣東部，是淡水與海水交會的汽水湖。面積約79平方公里，是日本第7大湖，在汽水湖中排名第3。這裡的大和蜆（Corbicula japonica）漁獲量，據稱為日本第一。
-                </p>
-                <p>
-                    scène的2026年秋季套餐中，搭配星鰻料理的清湯，使用了星鰻與蜆熬製的高湯。
-                </p>
-            </div>
-
-            <div class="article-section">
-                <div class="section-label">03 / Cheese</div>
-                <h2>木次乳業的乳酪——<span class="phrase">島根縣雲南市的乳品製造商</span></h2>
-                <p>
-                    木次乳業（きすきにゅうぎょう）位於島根縣雲南市，1962年創業。1978年，成為日本第一家將低溫殺菌牛奶推入一般市場的公司。
-                </p>
-                <p>
-                    乳酪產品有卡芒貝爾、高達、波羅伏洛、莫札瑞拉等，scène的套餐有時也會使用。
-                </p>
-                <div class="info-box">
-                    <span class="info-label">木次乳業基本資訊</span>
-                    <p>地址：島根縣雲南市木次町東日登228-2　創業：1962年　主要產品：低溫殺菌牛奶、<span class="phrase">乳酪、優格</span></p>
-                </div>
-            </div>
-
-            <div class="article-section">
-                <div class="section-label">04 / Vegetables</div>
-                <h2>大山的蔬菜與菇類——<span class="phrase">來自山麓的田地與森林</span></h2>
-                <p>
-                    大山山麓的田地，是排水良好、富含有機質的<span class="phrase">火山灰土。</span>
-                </p>
-
-                <div class="ingredient-row">
-                    <div class="ingredient-num">01</div>
-                    <div class="ingredient-body">
-                        <span class="season-tag">秋季至初夏</span>
-                        <h4>大山青花菜</h4>
-                        <p>大山山麓的特產，2018年登錄於日本的地理標示（GI）保護制度。特色是甜味明顯、澀味少，除盛夏外<span class="phrase">幾乎全年出貨。</span></p>
-                    </div>
-                </div>
-
-                <div class="ingredient-row">
-                    <div class="ingredient-num">02</div>
-                    <div class="ingredient-body">
-                        <span class="season-tag">當日採收</span>
-                        <h4>坂田農園的蔬菜與香草</h4>
-                        <p>使用大山町坂田農園採收的蔬菜與香草。食材每天不同，沒有固定的樣貌。</p>
-                    </div>
-                </div>
-
-                <div class="ingredient-row">
-                    <div class="ingredient-num">03</div>
-                    <div class="ingredient-body">
-                        <span class="season-tag">秋季</span>
-                        <h4>原木菇類</h4>
-                        <p>2026年秋季套餐中的「大山おこわ」，是以柴火燻香的松葉蟹與原木菇類搭配糯米飯的料理。</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="article-section">
-                <div class="section-label">05 / Seafood</div>
-                <h2>日本海的海鮮——<span class="phrase">秋季料理與境港的漁獲</span></h2>
-                <p>
-                    scène的2026年秋季套餐，使用白螺、星鰻、竹筴魚與松葉蟹。以下也介紹山陰各漁港具代表性的海鮮。
-                </p>
-
-                <h3>境港的黑鮪魚與紅雪蟹</h3>
-                <p>
-                    境港（鳥取縣境港市）是日本海側的主要漁港。黑鮪魚以圍網在日本海西部捕撈，是夏季境港的代表性漁獲。紅雪蟹（紅ズワイガニ）的卸貨量為日本第一，漁期為9月至6月，以蟹籠在水深800公尺以上的<span class="phrase">深海捕撈。</span>
-                </p>
-
-                <h3>喉黑（赤鯥，ノドグロ）</h3>
-                <p>
-                    因喉嚨深處呈黑色而得名，是以油脂豐富著稱的高級魚，主要以底拖網捕撈。
-                </p>
-            </div>
-
-            <div class="article-section">
-                <div class="section-label">06 / Sake &amp; Beer</div>
-                <h2>地酒與啤酒——<span class="phrase">山陰的釀造者</span></h2>
-
-                <h3>鳥取・島根的日本酒</h3>
-                <p>
-                    境港市的千代むすび酒造，使用鳥取縣特有的酒米「強力（ごうりき）」釀酒。伯耆町的久米桜酒造，以大山的伏流水釀造。島根縣出雲市的板倉酒造，是「天穏」的酒藏。
-                </p>
-
-                <h3>奧大山的水與大山G啤酒</h3>
-                <p>
-                    大山南麓的江府町，是「三得利天然水 奧大山」的採水地。伯耆町的久米桜麦酒，使用大山的伏流水釀造「大山Gビール」（Daisen G Beer）。
-                </p>
-            </div>
-
-            <div class="article-cta">
-                <h2>食材的故事，<span class="phrase">在盤中呈現</span></h2>
-                <p>
-                    山陰食材的物語，在scène主廚的法式技法下於盤中綻放。在大山森林深處，以一頓套餐料理，感受這片土地的記憶。
-                </p>
-                <a href="https://airhost128803.airhost.co/en" target="_blank" rel="noopener" class="btn-outline">確認住宿空房</a>
-                <a href="../../zh/index.html#cuisine" class="btn-outline">了解 scène 的套餐料理</a>
-            </div>
-
-            <div class="related-guides">
-                <p class="related-guides-label">More Guides</p>
-                <div class="related-guides-grid">
-                    <a href="daisen-area-guide.html" class="related-guide-card">
-                        <span class="rg-eyebrow">— Area Guide</span>
-                        <span class="rg-title">大山周邊觀光景點完全指南</span>
-                    </a>
-                    <a href="access-from-tokyo-osaka.html" class="related-guide-card">
-                        <span class="rg-eyebrow">— Access</span>
-                        <span class="rg-title">如何從東京・大阪・海外抵達 scène</span>
-                    </a>
-                </div>
-            </div>
-
-            <div class="lang-links">
-                <span>以其他語言閱讀：</span>
-                <a href="../../guides/sanin-ingredients-story.html">日本語</a>
-                <a href="../../en/guides/sanin-ingredients-story.html">English</a>
-                <a href="sanin-ingredients-story.html" class="lang-active">繁體中文</a>
-            </div>
-        </div>
-    </main>
+    <main class="g">
+<header class="g-head"><figure><img src="../../assets/images/guide/photo-vegetables.webp" alt="盤中的茄子、小黃瓜、帶花櫛瓜等夏季蔬菜" style="object-position:55% 50%"></figure>
+<div class="g-hd"><nav class="breadcrumb" aria-label="麵包屑導覽"><a href="../../zh/index.html">首頁</a> <span>/</span> 山陰食材故事</nav>
+<h1><span>山陰食材</span><span>故事</span></h1>
+<p class="g-lead">scène 的套餐沒有固定菜單，內容隨當時遇見的食材而改變。以下介紹套餐中有時會使用的山陰食材及其產地。</p></div></header>
+<div class="g-paper">
+<div class="g-cols"><nav class="g-toc" aria-label="目錄"><ul><li><a href="#oyster">隱岐岩牡蠣</a></li><li><a href="#clam">宍道湖蜆</a></li><li><a href="#cheese">木次乳業起司</a></li><li><a href="#vegetables">大山蔬菜與菇類</a></li><li><a href="#seafood">日本海海產</a></li><li><a href="#sake">在地清酒與啤酒</a></li></ul><div class="g-rsv"><a href="https://www.tablecheck.com/ja/scene-sanin" target="_blank" rel="noopener">餐廳訂位</a><a href="https://airhost128803.airhost.co/en" target="_blank" rel="noopener">查詢住宿空房</a></div></nav>
+<div class="g-main"><section class="g-map lm-food"><figure><div class="m"><picture><source media="(max-width:700px)" srcset="../../assets/images/guide/map-food-sp.svg" width="350" height="420"><img src="../../assets/images/guide/map-food-pc.svg" width="852" height="680" alt=""></picture><h2>本文食材產地</h2><span class="sea" style="--x:15.42%;--y:56.03%;--sx:1.73%;--sy:55.98%">日本海</span><a class="pt no l oki" href=#oyster style="--x:41.63%;--y:23.24%;--sx:40.85%;--sy:23.44%"><span><b>隱岐</b>岩牡蠣</span></a><a class="pt no r shin" href=#clam style="--x:38.01%;--y:78.8%;--sx:35.44%;--sy:78.58%"><span><b>宍道湖</b>蜆</span></a><a class="pt r" href=#cheese style="--x:35.68%;--y:93.78%;--sx:31.97%;--sy:93.45%"><span><b>雲南市木次町</b>起司</span></a><a class="pt no2 up" href=#seafood style="--x:53.05%;--y:71.09%;--sx:57.88%;--sy:70.93%"><span><b>境港</b>黑鮪魚、紅楚蟹、清酒</span></a><a class="pt l" href=#sake style="--x:26.4%;--y:87.82%;--sx:18.13%;--sy:87.52%"><span><b>出雲</b>清酒</span></a><div class="pt me solo" style="--x:70.2%;--y:84.22%;--sx:83.47%;--sy:83.96%"><span><b>scène</b></span></div><a class="pt no r dai" href=#vegetables style="--x:70.2%;--y:84.22%;--sx:83.47%;--sy:83.96%"><span><b>大山山麓</b>蔬菜與菇類、清酒、啤酒</span></a><span class="km" style="--w:12.35%;--sw:18.43%"><span>20km</span></span></div><figcaption>地圖由「國土地理院向量圖磚提供實驗」的資料加工製成。</figcaption></figure><ul class="g-list"><li><a href="#oyster">隱岐<span>岩牡蠣</span></a></li><li><a href="#clam">宍道湖<span>蜆</span></a></li><li><a href="#cheese">雲南市<span>起司</span></a></li><li><a href="#vegetables">大山<span>蔬菜</span></a></li><li><a href="#seafood">境港<span>海產</span></a></li><li><a href="#sake">山陰<span>清酒</span></a></li></ul></section><p class="g-checked s">2026 年 12 月 26 日更新</p><section class="g-s" id="oyster"><h2><span class="t">隱岐岩牡蠣</span><small>春夏為產季</small></h2><div class="g-w"><div><p>真牡蠣以冬季為產季，岩牡蠣則在產卵前的春夏肥美當令，也稱「夏牡蠣」。1992 年在隱岐西之島町養殖成功，現於隱岐與出雲海域養殖。</p><p class="s">養殖時將附著於貝殼的稚貝吊掛在海中繩索上，經 3～4 年長到可出貨的大小。</p></div><dl class="d"><dt>產地</dt><dd>島根縣隱岐群島</dd><dt>產季</dt><dd>春季至夏季<br>海士町品牌「春香」生食出貨期為 3～5 月</dd><dt>學名</dt><dd>Crassostrea nippona</dd></dl></div></section><section class="g-s" id="clam"><h2><span class="t">宍道湖蜆</span><small>漁獲量號稱日本第一</small></h2><div class="g-w"><div><p>宍道湖是位於島根縣東部的汽水湖，淡水與海水在此交匯。這裡的大和蜆漁獲量號稱日本第一。</p><p>scène 2026 年秋季套餐中，搭配星鰻料理的清湯使用了星鰻與蜆的高湯。</p></div><dl class="d"><dt>宍道湖面積</dt><dd>約 79 平方公里<br>日本第 7 大湖，汽水湖中排名第 3</dd></dl></div></section><section class="g-s" id="cheese"><h2><span class="t">木次乳業起司</span><small>島根縣雲南市</small></h2><div class="g-w"><div><p>木次乳業是位於島根縣雲南市的乳品公司。創立於 1962 年，1978 年成為日本首家在一般市場販售低溫殺菌鮮乳的業者。</p><p>生產卡門貝爾、高達、波芙隆、莫札瑞拉等起司，scène 的套餐有時也會使用。</p></div><dl class="d"><dt>地址</dt><dd>島根縣雲南市木次町東日登228-2</dd><dt>主要產品</dt><dd>低溫殺菌鮮乳、起司、優格</dd></dl></div></section><section class="g-s" id="vegetables"><h2><span class="t">大山蔬菜與菇類</span><small>來自山麓的田地與森林</small></h2><div class="g-w"><div><p class="s">大山山麓分布著排水良好、富含有機質的黑色火山灰土田地。</p><h3>大山青花菜</h3><p class="s">2018 年登錄日本地理標示（GI）保護制度的大山山麓特產。甜味濃、澀味少，除盛夏外幾乎全年出貨。</p><h3>坂田農園的蔬菜與香草</h3><p>大山町農家坂田裕明先生田裡收穫的蔬菜與香草。食材每日不同，沒有固定樣貌。</p><h3>原木菇類</h3><p class="s">2026 年秋季套餐的「大山糯米飯」，以柴火薰香的松葉蟹搭配原木菇類。</p></div><dl class="d"><dt>大山青花菜</dt><dd>秋季至初夏</dd><dt>蔬菜與香草</dt><dd>當日收穫</dd><dt>原木菇類</dt><dd>秋</dd></dl></div></section><section class="g-s" id="seafood"><h2><span class="t">日本海海產</span><small>秋季料理與境港的魚</small></h2><div class="g-w"><div><p>scène 2026 年秋季套餐使用白峨螺、星鰻、竹筴魚與松葉蟹。以下也介紹山陰港口的代表性海產。</p><h3>境港的黑鮪魚與紅楚蟹</h3><p>境港（鳥取縣境港市）是日本海側的主要漁港。黑鮪魚在日本海西部以圍網捕撈，是境港夏季的代表魚種。紅楚蟹漁獲量日本第一，於水深 800 公尺以下海域以蟹籠捕撈。</p><h3>紅喉（赤鯥）</h3><p>因喉嚨深處呈黑色而在日本稱為「黑喉」，是以油脂豐腴聞名的高級魚，主要以底拖網捕撈。</p></div><dl class="d"><dt>黑鮪魚</dt><dd>夏</dd><dt>紅楚蟹漁期</dt><dd>9 月至 6 月</dd></dl></div></section><section class="g-s" id="sake"><h2><span class="t">在地清酒與啤酒</span><small>山陰的職人</small></h2><div class="g-w"><div><h3>鳥取・島根的清酒</h3><p class="s">境港市的千代結酒造使用鳥取縣特有的酒米「強力」釀酒。伯耆町的久米櫻酒造以大山伏流水釀造。島根縣出雲市的板倉酒造是「天穩」的酒藏。</p><h3>奧大山之水與大山G啤酒</h3><p class="s">位於大山南麓的江府町是「三得利天然水 奧大山」的水源地。伯耆町的久米櫻麥酒以大山伏流水釀造「大山G啤酒」。</p></div><dl class="d"><dt>千代結酒造</dt><dd>鳥取縣境港市</dd><dt>久米櫻酒造、久米櫻麥酒</dt><dd>鳥取縣伯耆町</dd><dt>板倉酒造</dt><dd>島根縣出雲市</dd></dl></div></section></div></div>
+<section class="g-about"><figure><img src="../../assets/images/guide/photo-exterior.webp" alt="白天的 scène 外觀" loading="lazy"></figure><div><h2>關於本文</h2>
+<p>scène | Restaurant &amp; Stay 是位於鳥取縣大山町大山115-7的餐廳，鄰近大山寺參道，也提供住宿。</p><p>套餐內容隨當時食材而改變，本文介紹的食材不一定每次都會出現。</p></div></section>
+</div>
+<div class="g-end"><section><h2>在 scène 的套餐中品嚐山陰食材</h2><p>scène 主廚以法式料理手法烹調山陰食材。請在大山的森林中享用。</p><a class="g-btn is-main" href="../../zh/index.html#cuisine">查看套餐料理</a><a class="g-btn" href="https://airhost128803.airhost.co/en" target="_blank" rel="noopener">查詢住宿空房</a></section>
+<section><h2>其他指南</h2><ul><li><a href="daisen-area-guide.html">大山周邊觀光景點</a></li><li><a href="access-from-tokyo-osaka.html">從東京、大阪與海外前往</a></li><li><a href="daisen-ski-2026-2027.html">大山滑雪場 2026-2027</a></li></ul>
+<p class="g-lang">其他語言版本<a href="../../guides/sanin-ingredients-story.html" lang="ja">日本語</a><a href="../../en/guides/sanin-ingredients-story.html" lang="en">English</a></p></section></div>
+</main>
 
     <footer class="footer">
         <div class="wrap footer-inner">
