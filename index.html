@@ -6,7 +6,7 @@
 
     <title>scène | Restaurant &amp; Stay（セヌ）｜鳥取・大山の森に佇む宿泊もできるフレンチレストラン</title>
     <meta name="description" content="大山の森に佇む「scène | Restaurant &amp; Stay（セヌ）」。大山の自然や山陰の風土、季節の移ろいを、一皿一皿に表現するレストランです。食事のあとは、その余韻を楽しみながら、大山の森で一夜を過ごすこともできます。">
-    <meta name="theme-color" content="#0f0f0f">
+    <meta name="theme-color" content="#100b08">
 
     <link rel="canonical" href="https://scene-daisen.com/">
     <link rel="alternate" hreflang="ja" href="https://scene-daisen.com/">
@@ -21,7 +21,7 @@
     <meta property="og:description" content="大山の自然や山陰の風土、季節の移ろいを、一皿一皿に表現するレストラン。食事のあとは、大山の森で一夜を過ごすこともできます。">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://scene-daisen.com/">
-    <meta property="og:image" content="https://scene-daisen.com/assets/images/main.webp">
+    <meta property="og:image" content="https://scene-daisen.com/assets/images/top/og.jpg">
     <meta property="og:locale" content="ja_JP">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:site_name" content="scène | Restaurant &amp; Stay（セヌ）">
@@ -29,14 +29,14 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="scène | Restaurant &amp; Stay（セヌ）｜鳥取・大山にある宿泊もできるフレンチレストラン">
     <meta name="twitter:description" content="大山の自然や山陰の風土、季節の移ろいを、一皿一皿に表現するレストラン。食を目的に旅をする。">
-    <meta name="twitter:image" content="https://scene-daisen.com/assets/images/main.webp">
+    <meta name="twitter:image" content="https://scene-daisen.com/assets/images/top/og.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Klee+One:wght@400;600&family=Shippori+Mincho:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique:wght@400;500;700&family=Shippori+Mincho:wght@500;600&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
 
-    <link rel="preload" as="image" href="./assets/images/hero-poster.webp" fetchpriority="high">
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preload" as="image" href="./assets/images/top/plate-fish.webp" imagesrcset="./assets/images/top/plate-fish-s.webp 900w, ./assets/images/top/plate-fish.webp 1536w" imagesizes="(max-width:899px) 100vw, 54vw" fetchpriority="high">
+    <link rel="stylesheet" href="./assets/css/top.css">
 
     <link rel="icon" href="./assets/images/favicon.png">
     <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png">
@@ -59,7 +59,7 @@
                 "@id": "https://scene-daisen.com/#restaurant",
                 "name": "scène | Restaurant & Stay",
                 "alternateName": ["セヌ", "Scène", "Scene"],
-                "image": "https://scene-daisen.com/assets/images/main.webp",
+                "image": "https://scene-daisen.com/assets/images/top/og.jpg",
                 "url": "https://scene-daisen.com/",
                 "description": "鳥取県大山町の森にある、宿泊もできるレストラン。山陰の旬の食材を使ったフレンチのコース料理と、森の静寂を楽しめる客室（3室）。",
                 "address": {
@@ -222,351 +222,232 @@
     <!-- ===== HM Analytics END ===== -->
 </head>
 <body>
-    <div class="noise-overlay"></div>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header">
+  <a href="./index.html" class="brand">scène</a>
+  <nav class="nav-desktop" aria-label="メインナビゲーション"><a href="#cuisine">料理</a><a href="#menu">お品書きとコース</a><a href="#concept">お店について</a><a href="#rooms">客室</a><a href="#news">お知らせ</a><a href="#faq">よくあるご質問</a><a href="#contact">お問い合わせ</a><a href="#access">アクセス</a><a href="./guides/daisen-area-guide.html">観光ガイド</a></nav>
+  <div class="lang"><a href="./index.html" aria-current="page">JP</a><a href="./index.en.html">EN</a><a href="./zh/">中文</a></div>
+  <a class="btn-stone head-cta" href="https://www.tablecheck.com/ja/scene-sanin" target="_blank" rel="noopener">食事を予約</a>
+  <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="モバイルナビゲーション"><a href="#cuisine" onclick="toggleMenu()">料理</a><a href="#menu" onclick="toggleMenu()">お品書きとコース</a><a href="#concept" onclick="toggleMenu()">お店について</a><a href="#rooms" onclick="toggleMenu()">客室</a><a href="#news" onclick="toggleMenu()">お知らせ</a><a href="#faq" onclick="toggleMenu()">よくあるご質問</a><a href="#contact" onclick="toggleMenu()">お問い合わせ</a><a href="#access" onclick="toggleMenu()">アクセス</a><a href="./guides/daisen-area-guide.html" onclick="toggleMenu()">観光ガイド</a><div class="lang"><a href="./index.html" aria-current="page">JP</a><a href="./index.en.html">EN</a><a href="./zh/">中文</a></div></nav>
 
-	<header class="site-header">
-        <a href="./index.html" class="brand">scène</a>
-        <nav class="nav-desktop" aria-label="メインナビゲーション">
-            <a href="#concept">お店について</a>
-            <a href="#cuisine">料理</a>
-            <a href="#rooms">客室</a>
-            <a href="#news">お知らせ</a>
-            <a href="#faq">よくあるご質問</a>
-            <a href="#contact">お問い合わせ</a>
-            <a href="#access">アクセス</a>
-            <a href="./guides/daisen-area-guide.html">観光ガイド</a>
+<main id="main">
+<div class="hero">
+  <figure class="hero-photo"><img src="./assets/images/top/plate-fish.webp" srcset="./assets/images/top/plate-fish-s.webp 900w, ./assets/images/top/plate-fish.webp 1536w" sizes="(max-width:899px) 100vw, 54vw" width="1536" height="2048" alt="皮を焼き上げた白身魚に、泡立てた緑のソースとグリーンピースを合わせた一皿" fetchpriority="high"></figure>
+  <div class="hero-text">
+    <p class="tagline"><span>料理のための、</span><span>静かな一夜。</span></p>
+    <div class="hero-name">
+      <h1>scène<span class="sr-only"> | </span><small>Restaurant &amp; Stay</small></h1>
+      <p>鳥取・大山の森に佇む<br>宿泊もできるフレンチレストラン</p>
+      <div class="hero-cta"><a class="btn-stone" href="https://www.tablecheck.com/ja/scene-sanin" target="_blank" rel="noopener">食事を予約</a><a class="btn-line" href="https://airhost128803.airhost.co/ja" target="_blank" rel="noopener">宿泊の空室を確認</a></div>
+    </div>
+  </div>
+</div>
 
-            <div class="lang-switch">
-                <a href="./index.html" aria-current="page" class="lang-active">JP</a>
-                <a href="./index.en.html">EN</a>
-                <a href="./zh/">中文</a>
-            </div>
-        </nav>
-        <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileMenu">
-            <span></span><span></span><span></span>
-        </button>
-    </header>
-    <nav class="mobile-menu" id="mobileMenu" aria-label="モバイルナビゲーション">
-        <a href="#concept" onclick="toggleMenu()">お店について</a>
-        <a href="#cuisine" onclick="toggleMenu()">料理</a>
-        <a href="#rooms" onclick="toggleMenu()">客室</a>
-        <a href="#news" onclick="toggleMenu()">お知らせ</a>
-        <a href="#faq" onclick="toggleMenu()">よくあるご質問</a>
-        <a href="#contact" onclick="toggleMenu()">お問い合わせ</a>
-        <a href="#access" onclick="toggleMenu()">アクセス</a>
-        <a href="./guides/daisen-area-guide.html">観光ガイド</a>
+<section id="cuisine" class="cuisine">
+  <div class="cui-head">
+    <h2>山陰の恵みを<br>フレンチという手法で</h2>
+    <div class="lead">
+      <p>山陰の海、山、里が育む食材を、フレンチの技法で仕立てます。畑の野菜やハーブ、日本海の魚介、隠岐の島の岩牡蠣、宍道湖の<span class="nw">蜆——</span>シェフ自ら生産者のもとへ足を運び、顔の見える関係の中から届く素材だけを選んでいます。</p>
+      <p>アミューズからデザートまで、一皿ごとに表情を変えるコースで、この土地でしか味わえないひと時をお届けします。</p>
+    </div>
+  </div>
 
-        <div class="mobile-lang-switch">
-            <a href="./index.html" aria-current="page" class="lang-active">JP</a>
-            <a href="./index.en.html">EN</a>
-                <a href="./zh/">中文</a>
+  <div class="r1">
+    <figure class="f-flower"><img src="./assets/images/top/amuse-flower.webp" srcset="./assets/images/top/amuse-flower-s.webp 800w, ./assets/images/top/amuse-flower.webp 1300w" sizes="(max-width:899px) 88vw, 40vw" width="1300" height="1733" alt="ハーブと食用花を敷きつめた器に盛ったアミューズ" loading="lazy" decoding="async"><figcaption>食用花のアミューズ</figcaption></figure>
+    <div class="r1-side">
+      <figure class="f-aji"><img src="./assets/images/top/amuse-aji.webp" srcset="./assets/images/top/amuse-aji-s.webp 600w, ./assets/images/top/amuse-aji.webp 1000w" sizes="(max-width:899px) 56vw, 24vw" width="1000" height="1333" alt="麦を敷いた器に並ぶ、魚のタルタルをのせた小さなトースト" loading="lazy" decoding="async"></figure>
+      <div class="note">
+        <h3>生産者から直接仕入れる</h3>
+        <p>食材は生産者から直接仕入れ、野菜やハーブは収穫してすぐのものを使います。畑の様子に合わせて、皿の内容も日々変わります。</p>
+        <p><a href="./guides/sanin-ingredients-story.html">山陰の食材と生産者について読む</a></p>
+      </div>
+    </div>
+  </div>
+
+  <figure class="f-soup"><img src="./assets/images/top/plate-soup.webp" srcset="./assets/images/top/plate-soup-s.webp 800w, ./assets/images/top/plate-soup.webp 1536w" sizes="(max-width:899px) 100vw, 66vw" width="1536" height="2048" alt="白い器に注いだ、細かな泡のスープとグリーンアスパラガス" loading="lazy" decoding="async"></figure>
+
+  <div class="r2">
+    <div class="note">
+      <h3>薪の火を取り入れる</h3>
+      <p>コースには、白バイ貝や鹿肉などを薪の火で焼き上げる皿を組み込んでいます。焼き目と薪の香りを重ねて仕上げます。</p>
+    </div>
+    <figure class="f-deer"><img src="./assets/images/top/plate-deer.webp" srcset="./assets/images/top/plate-deer-s.webp 800w, ./assets/images/top/plate-deer.webp 1536w" sizes="(max-width:899px) 100vw, 50vw" width="1536" height="2048" alt="白い皿の上に、薪火で焼いた熟成鹿肉と赤いソース、焼いた根菜" loading="lazy" decoding="async"><figcaption>熟成鹿肉の薪火焼</figcaption></figure>
+  </div>
+
+  <div class="r3">
+    <figure class="f-pasta"><img src="./assets/images/top/plate-pasta.webp" srcset="./assets/images/top/plate-pasta-s.webp 800w, ./assets/images/top/plate-pasta.webp 1536w" sizes="(max-width:899px) 100vw, 46vw" width="1536" height="2048" alt="澄んだスープに浮かべた自家製パスタ" loading="lazy" decoding="async"><figcaption>牛骨スープ、大山小麦の自家製パスタ</figcaption></figure>
+    <div class="small-two">
+      <figure><img src="./assets/images/dish-06.webp" width="400" height="400" alt="海藻を敷いた器に盛った、隠岐の島の岩牡蠣" loading="lazy"><figcaption>隠岐の島岩牡蠣、ロメインレタス</figcaption></figure>
+      <figure><img src="./assets/images/dish-01.webp" width="400" height="400" alt="穴子に大山リーフとセロリを重ねた一皿" loading="lazy"><figcaption>穴子、マジヤクリ、大山リーフ、セロリ</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="r4">
+    <figure class="f-fig"><img src="./assets/images/top/plate-fig.webp" srcset="./assets/images/top/plate-fig-s.webp 900w, ./assets/images/top/plate-fig.webp 2200w" sizes="(max-width:899px) 100vw, 64vw" width="2200" height="1650" alt="木の器に盛った、無花果の葉のブランマンジェとラム酒のアイス" loading="lazy" decoding="async"><figcaption>無花果の葉のブランマンジェ、ラム酒のアイス</figcaption></figure>
+    <figure class="f-berry"><img src="./assets/images/top/plate-strawberry.webp" srcset="./assets/images/top/plate-strawberry-s.webp 800w, ./assets/images/top/plate-strawberry.webp 1200w" sizes="(max-width:899px) 62vw, 28vw" width="1200" height="1600" alt="薄く切って重ねた苺と、白いアイスクリーム" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <div class="stone">
+    <picture><source media="(max-width:899px)" srcset="./assets/images/top/stone-tex.webp"><img src="./assets/images/top/stone.webp" srcset="./assets/images/top/stone-s.webp 1000w, ./assets/images/top/stone.webp 1536w" sizes="74vw" width="1536" height="2048" alt="" class="stone-img" loading="lazy" decoding="async"></picture>
+    <div class="stone-in">
+      <h2>お品書きの一例<small>2026年 秋</small></h2>
+      <dl class="menu-list"><div class="menu-item"><dt>伯耆大山786m</dt><dd>786mはレストランの標高。周辺で採れる食材で作る一皿です。黒文字の香りを移したベシャメルと山椒の葉を包んだ、揚げパンのような料理。</dd></div><div class="menu-item"><dt>大山こむぎ</dt><dd>小麦粉・塩・水と大山こむぎの酵母（サワー種）だけで焼いた自家製サワードゥを温かいフレンチトーストにし、鯵とハーブのタルタルを合わせて。</dd></div><div class="menu-item"><dt>坂田農園</dt><dd>大山町の農家・坂田裕明さんの畑で収穫した野菜とハーブの一皿。食材は日々変わり、決まった形はありません。</dd></div><div class="menu-item"><dt>白螺</dt><dd>昆布締めした白バイ貝とブロッコリーを薪火で焼き上げ、発酵させた蕪、ブロッコリーと貝出汁のピュレ、貝出汁と白ワインを泡立てたソース、炭化させた柚子の皮を添えて。</dd></div><div class="menu-item"><dt>穴子</dt><dd>米粉で揚げた穴子のフリットと、穴子と白葱のつくね。穴子と蜆の出汁のコンソメに、焼き海苔とセロリのオイルを合わせて。</dd></div><div class="menu-item"><dt>地美恵</dt><dd>奥大山地美恵から届く猪。端肉の肉団子に、糠漬けにしたビーツの果汁と刻んだビーツを合わせたソース。</dd></div><div class="menu-item"><dt>大山おこわ</dt><dd>乾燥キノコの出汁で炊き上げ、薪火で香りをつけた松葉蟹と原木キノコを合わせたおこわ。松葉蟹のスープとともに。</dd></div><div class="menu-item"><dt>柿<span class="menu-tag">デセール</span></dt><dd>北栄町のあんぽ柿と輝太郎柿に、日本酒のグラニテとヘーゼルナッツのアイス。</dd></div><div class="menu-item"><dt>黒文字<span class="menu-tag">デセール</span></dt><dd>黒文字のキャラメルアイスと黒文字のリオレに、キャラメリゼした和梨のピュレ。</dd></div></dl>
+    </div>
+    <div class="stone-foot" aria-hidden="true"><img src="./assets/images/top/stone-s.webp" width="1000" height="1333" alt="" loading="lazy"></div>
+  </div>
+  <div class="course">
+    <h2>コースのご案内</h2>
+    <dl>
+      <div><dt>ディナーコース</dt><dd class="price">16,500円<small>（税込）</small></dd><dd>料理8品、デセール2品、お茶菓子3種、<span class="nw">自家製サワードゥ</span></dd></div>
+      <div><dt>ランチコース</dt><dd class="price">13,200円<small>（税込）</small></dd><dd>料理7品、デセール2品、お茶菓子3種、<span class="nw">自家製サワードゥ</span></dd></div>
+    </dl>
+    <p>昼と夜で料理の内容は基本的に同じです。ランチは料理が1品少ない構成になります。</p>
+    <p>レストランはコース料理のみのご提供です。お品書きは一例で、季節の移ろいや仕入れにより、内容は日々変わります。</p>
+    <p>ご宿泊の方の夕食は、事前のご予約が必要です。</p>
+    <a class="btn-stone" href="https://www.tablecheck.com/ja/scene-sanin" target="_blank" rel="noopener">食事を予約</a>
+    <p class="ig"><a href="https://www.instagram.com/scene_sanin/" target="_blank" rel="noopener">Instagram @scene_sanin</a></p>
+  </div>
+</section>
+
+<section class="chef">
+  <figure><img src="./assets/images/top/hirame.webp" srcset="./assets/images/top/hirame-s.webp 900w, ./assets/images/top/hirame.webp 2200w" sizes="(max-width:899px) 100vw, 60vw" width="2200" height="1650" alt="石積みの壁の前で、大きな魚を掲げる料理人" loading="lazy" decoding="async"></figure>
+  <div class="chef-text">
+    <p class="chef-quote">その日の山陰を、一皿に</p>
+    <h2><small>料理長</small>前田 帆貴<span lang="en">Hotaka Maeda</span></h2>
+    <p>鳥取県出身の料理人。東京のビストロで料理長を務めた後、ミシュラン星付きレストランでも研鑽を積み、フレンチの技法と食材への向き合い方を磨いてきました。自身の料理はまだ道半ばと考え、故郷・山陰の食材と真摯に向き合いながら、より良い一皿を目指し続けています。</p>
+  </div>
+</section>
+
+<section id="concept" class="concept">
+  <div class="con-text">
+    <h2>大山の風土を味わう<br>食を目的とした旅</h2>
+    <p>大山の森に佇む「<span class="nw">scène | Restaurant &amp; Stay（セヌ）</span>」。大山の自然や山陰の風土、季節の移ろいを、一皿一皿に表現するレストランです。</p>
+    <p>大山町の畑で育つ野菜やハーブ、大山こむぎの酵母を使った自家製パン、日本海の魚介。肉料理には、その時々に猟師さんが捕獲した野生肉の中から、上質なものを厳選して使用しています。牛や豚などの家畜肉は原則として使用せず、ご希望に応じて提供しています。</p>
+    <p>決まったメニューは設けず、その時々に出会う食材を、料理人の感性と技術を通して、一つのコースへと仕立てます。季節や食材との出会いによってコースの内容も変化し、訪れるたびに異なる料理や味わいを楽しむことができます。</p>
+    <p>食事のあとは、その余韻を楽しみながら、大山の森で一夜を過ごすこともできます。</p>
+    <p>食を目的に旅をする。</p>
+  </div>
+  <figure class="con-room"><img src="./assets/images/concept-dining.webp" width="1050" height="1400" alt="窓の外に緑が見える、scèneのダイニング" loading="lazy"></figure>
+  <div class="name">
+    <figure><img src="./assets/images/top/name-plate.webp" srcset="./assets/images/top/name-plate-s.webp 800w, ./assets/images/top/name-plate.webp 1536w" sizes="(max-width:899px) 100vw, 44vw" width="1536" height="2048" alt="「scène」の文字を刻んだ石のプレートと、金蓮花の花" loading="lazy" decoding="async"></figure>
+    <div>
+      <h3>scèneという名前</h3>
+      <p>scène（セヌ）は、フランス語で「情景」を意味します。その日の天気、気温、空気の匂い。畑と海から届く、その日だけの食材。それらすべてを「一皿の情景」として表現すること。</p>
+    </div>
+  </div>
+</section>
+
+<section id="rooms" class="rooms">
+  <div class="rooms-head">
+    <h2>静けさに浸る 3つの客室</h2>
+    <p>食事の余韻と大山の静けさに浸るための、3つの客室。過度な装飾は設けず、窓から切り取られる森の景色と、深呼吸できる余白をご用意しました。</p>
+  </div>
+  <div class="rooms-row">
+    <article>
+      <img src="./assets/images/room-010.webp" width="1400" height="1051" alt="客室010。ツインベッドの部屋" loading="lazy">
+      <h3>010<span>廊下の向かいに貸切の陶器風呂</span></h3>
+      <p>客室を出て、廊下を挟んだ向かい側に、010にご宿泊の方だけがお使いいただける貸切風呂があります。ゆったりとした陶器の浴槽を据えた室内の風呂で、露天ではありませんが、鍵をかけて一室まるごと貸切でお使いいただけます。滞在中は時間を決めずにご自由にどうぞ。</p>
+      <p class="spec">ツイン＋エキストラベッド（最大3名様）<br>シャワー・トイレ（室内）</p>
+    </article>
+    <article class="port">
+      <img src="./assets/images/room-020.webp" width="901" height="1200" alt="客室020。ダブルベッドの部屋" loading="lazy">
+      <h3>020<span>ふたりのための静かなひと部屋</span></h3>
+      <p>ダブルベッドをひとつ備えた、シンプルな客室。余計なものを削ぎ落とし、ただ心地よく眠るためだけの空間です。</p>
+      <p class="spec">ダブルベッド 1台（1〜2名様）<br>シャワー・トイレ（室内）</p>
+    </article>
+    <article>
+      <img src="./assets/images/room-030.webp" width="1400" height="1051" alt="客室030。ツインベッドの部屋" loading="lazy">
+      <h3>030<span>余白を楽しむツインの客室</span></h3>
+      <p>ツインベッドにエキストラベッドを加え、最大3名様までご利用いただける客室。窓辺で森の気配を感じながら、ゆっくりとお休みいただけます。</p>
+      <p class="spec">ツイン＋エキストラベッド（最大3名様）<br>シャワー・トイレ（浴槽はありません）</p>
+    </article>
+  </div>
+  <div class="folds">
+    <details>
+      <summary>朝食<span>追加オプション、1名3,300円（税込）</span></summary>
+      <div class="fold-in">
+        <img src="./assets/images/breakfast.webp" width="800" height="800" alt="朝食の一例。木のトレーに小鉢5種、蒸籠の蒸し野菜、しじみのおすまし、ごはん" loading="lazy">
+        <div>
+          <p>地元の食材を中心にした和朝食を、ご宿泊の方に追加オプションでご用意しています。</p>
+          <dl>
+            <dt>内容</dt><dd>鳥取県産のお米を炊いたごはん、宍道湖の大粒しじみのおすまし、大山町の無農薬野菜を蒸した一皿、季節の野菜や山陰の魚を使った小鉢5種</dd>
+            <dt>お申し込み</dt><dd>事前のご予約が必要です。ご予約後、宿泊日の3日前までに、ご予約者名・宿泊日・人数をメールでお知らせください。<br><a href="mailto:scene_reservation@npo-yui.com">scene_reservation@npo-yui.com</a></dd>
+            <dt>休止期間</dt><dd>2026年12月29日（火）〜2027年1月10日（日）のご宿泊は、朝食のご用意を休止いたします</dd>
+          </dl>
         </div>
-    </nav>
-
-    <main>
-        <div class="hero hero-split">
-            <div class="hero-text">
-                <div class="hero-content">
-                    <span class="hero-eyebrow">鳥取・大山の森に佇む<br>宿泊もできるフレンチレストラン</span>
-                    <h1 class="hero-main">scène<span class="name-tag"><span class="sr-only"> | </span>Restaurant &amp; Stay</span></h1>
-                    <p class="hero-sub">料理のための、静かな一夜。</p>
-                </div>
-            </div>
-            <div class="hero-media">
-                <video class="hero-video-bg" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
-                    <source src="./assets/video/hero-cuisine-course.mp4" type="video/mp4">
-                </video>
-                <video class="hero-video" autoplay muted loop playsinline preload="metadata"
-                       poster="./assets/images/hero-poster.webp"
-                       aria-label="アミューズからデザートまで、scèneのコース料理を映した映像">
-                    <source src="./assets/video/hero-cuisine-course.mp4" type="video/mp4">
-                </video>
-                <div class="hero-media-scrim" aria-hidden="true"></div>
-            </div>
+      </div>
+    </details>
+    <details>
+      <summary>水回りとアメニティ<span>全室に洗面台、シャワールーム、トイレ</span></summary>
+      <div class="fold-in">
+        <div class="pair"><img src="./assets/images/room-010-bath.webp" width="1400" height="1051" alt="010専用の貸切風呂。陶器の浴槽を据えた室内の風呂" loading="lazy"><img src="./assets/images/room-shower.webp" width="825" height="1100" alt="洗面台とトイレ、シャワールーム" loading="lazy"></div>
+        <div>
+          <p>全室に洗面台・シャワールーム・トイレを備えています。浴槽があるのは、010にご宿泊の方専用の貸切風呂（廊下の向かいにある室内の陶器風呂）だけです。その他の客室はシャワーのみとなります。</p>
+          <dl>
+            <dt>アメニティ</dt><dd>歯ブラシ、ヘアブラシ、髭剃り、シャワーキャップ、シャンプー・コンディショナー・ボディソープ、スキンケアセット（クレンジングオイル・洗顔料・化粧水・乳液）、ビューティーセット（コットン・綿棒）、タオル、パジャマ</dd>
+            <dt>備品</dt><dd>ドライヤー、冷蔵庫（48L）、テレビ、Wi-Fi</dd>
+          </dl>
         </div>
+      </div>
+    </details>
+    <details>
+      <summary>館内の設備<span><span class="nw">チェックイン 15:00〜22:00、</span><span class="nw">チェックアウト 10:00</span></span></summary>
+      <div class="fold-in">
+        <div class="pair"><img src="./assets/images/facility-restaurant.webp" width="1050" height="1400" alt="夕食と朝食をお召し上がりいただくレストラン" loading="lazy"><img src="./assets/images/interior-stainedglass.webp" width="1050" height="1399" alt="館内の木の壁にはめ込んだ、月と大山を描いたステンドグラス" loading="lazy"></div>
+        <dl>
+          <dt>レストラン</dt><dd>夕食・朝食はレストランでお召し上がりいただきます。いずれもオプションで、事前のご予約が必要です。素泊まりも承ります（ディナーコースは18:00からのスタートとなります）。</dd>
+          <dt>フロント</dt><dd>ソファーを置いた、くつろぎのスペースがあります。</dd>
+          <dt>コーヒー</dt><dd>客室前にコーヒーマシンを設置しています。ご自由にお使いください。</dd>
+          <dt>ミニバー</dt><dd>客室前の冷蔵庫にビール・ソフトドリンクをご用意しています（有料・代金は料金箱へ）。</dd>
+          <dt>貸切風呂</dt><dd>010にご宿泊の方専用の陶器風呂（廊下の向かい）</dd>
+          <dt>Wi-Fi</dt><dd>全館でご利用いただけます。</dd>
+          <dt>駐車場</dt><dd>建物前に2台分（無料）。12月後半〜3月初旬は4輪駆動車でないと、ほとんどの場合出入りできません。</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+  <a class="btn-line" href="https://airhost128803.airhost.co/ja" target="_blank" rel="noopener">宿泊の空室を確認</a>
+</section>
 
-        <section id="concept" class="section-padding">
-            <div class="wrap reveal">
-                <div class="concept-block">
-                    <div class="concept-text">
-                        <h2 class="heading-lg">大山の風土を味わう<br>食を目的とした旅</h2>
-                        <p class="text-muted-block">
-                            大山の森に佇む「<span class="nowrap">scène | Restaurant &amp; Stay（セヌ）</span>」。大山の自然や山陰の風土、季節の移ろいを、一皿一皿に<span class="phrase">表現するレストランです。</span><br><br>
-                            大山町の畑で育つ野菜やハーブ、大山こむぎの酵母を使った自家製パン、日本海の魚介。肉料理には、その時々に猟師さんが捕獲した野生肉の中から、上質なものを厳選して使用しています。牛や豚などの家畜肉は原則として使用せず、ご希望に応じて<span class="phrase">提供しています。</span><br><br>
-                            決まったメニューは設けず、その時々に出会う食材を、料理人の感性と技術を通して、一つのコースへと仕立てます。季節や食材との出会いによってコースの内容も変化し、訪れるたびに異なる料理や味わいを<span class="phrase">楽しむことができます。</span><br><br>
-                            食事のあとは、その余韻を楽しみながら、大山の森で一夜を<span class="phrase">過ごすこともできます。</span><br><br>
-                            食を目的に旅をする。
-                        </p>
-                        <div class="concept-name-block">
-                            <h3 class="concept-name-title">scèneという名前</h3>
-                            <p class="concept-name-desc">scène（セヌ）は、フランス語で「情景」を意味します。その日の天気、気温、空気の匂い。畑と海から届く、その日だけの食材。それらすべてを「一皿の情景」として<span class="phrase">表現すること。</span></p>
-                        </div>
-                    </div>
-                    <div class="concept-visual">
-                        <div class="concept-caption"><span class="vertical-text">鳥取県大山町、森の中のレストラン。</span></div>
-                        <img src="./assets/images/concept-dining.webp" class="concept-img" alt="大山の森に佇むscèneのダイニング内観。窓の緑とペンダント照明が灯る木のぬくもりの空間" width="1050" height="1400" loading="lazy">
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="access" class="access">
+  <figure class="acc-photo"><img src="./assets/images/top/exterior-dusk.webp" srcset="./assets/images/top/exterior-dusk-s.webp 900w, ./assets/images/top/exterior-dusk.webp 2180w" sizes="100vw" width="2180" height="1768" alt="夕暮れのscène。森を背にした平屋の窓に灯りがともる" loading="lazy" decoding="async"></figure>
+  <div class="acc-grid">
+    <div class="acc-main">
+      <h2>アクセス</h2>
+      <p class="addr">〒689-3318<br>鳥取県西伯郡大山町大山115-7</p>
+      <dl>
+        <dt>お車</dt><dd>米子自動車道「溝口IC」より約20分</dd>
+        <dt>公共交通機関</dt><dd>JR米子駅より日交バス「大山寺」行 約50分<br>「大山寺」バス停下車 徒歩5分</dd>
+        <dt>駐車場</dt><dd>建物の目の前に2台分（先着順・無料）<br>満車の場合はスタッフへお声がけください。近隣の無料駐車場をご案内いたします。</dd>
+        <dt>お問い合わせ</dt><dd><a href="mailto:scene_reservation@npo-yui.com">scene_reservation@npo-yui.com</a></dd>
+      </dl>
+      <p class="acc-links"><a href="https://www.google.com/maps?cid=9849888382189316459" target="_blank" rel="noopener">Google マップで開く</a><a href="./guides/access-from-tokyo-osaka.html">東京・大阪・海外からのアクセス</a><a href="./guides/daisen-area-guide.html">大山周辺の観光ガイド</a></p>
+    </div>
+    <div class="winter">
+      <img src="./assets/images/top/exterior-snow.webp" srcset="./assets/images/top/exterior-snow-s.webp 800w, ./assets/images/top/exterior-snow.webp 1600w" sizes="(max-width:899px) 100vw, 40vw" width="1600" height="1201" alt="雪に覆われた冬のscène" loading="lazy" decoding="async">
+      <h3><span class="nw">冬の駐車場</span><span class="nw">（12月後半〜3月初旬）</span></h3>
+      <p>雪のため、4輪駆動車でないと、建物の前にも近隣の無料駐車場にも、ほとんどの場合出入りできません。参道の坂を上れないときは、有料駐車場だけのご案内になります。</p>
+      <p>大山は豪雪地帯です。スタッドレスタイヤまたはチェーンをご用意ください。</p>
+    </div>
+  </div>
+  <div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3246.543026338573!2d133.5350!3d35.3920!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3556885366453959%3A0xc6657c66705600c0!2z44CSNjg5LTMzMTgg6bOl5Y-W55yM6KW_5L-v6YKh5aSn5bGx55S65aSn5bGx!5e0!3m2!1sja!2sjp!4v1703162700000!5m2!1sja!2sjp"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="scèneの所在地 - 鳥取県大山町">
+                        </iframe></div>
+</section>
 
-        <section id="cuisine" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">料理</span>
-                <h2 class="heading-lg">山陰の恵みを<br>フレンチという手法で</h2>
-                <p class="cuisine-note" style="margin-bottom: 48px;">※ お品書きは一例です。季節の移ろいや仕入れにより、内容は日々変わります。</p>
-
-                <div class="cuisine-intro">
-                    <p class="text-muted-block">
-                        山陰の海、山、里が育む食材を、フレンチの技法で仕立てます。畑の野菜やハーブ、日本海の魚介、隠岐の島の岩牡蠣、宍道湖の蜆——シェフ自ら生産者のもとへ足を運び、顔の見える関係の中から届く素材だけを選んでいます。
-                    </p>
-                    <p class="text-muted-block" style="margin-top: 16px;">
-                        アミューズからデザートまで、一皿ごとに表情を変えるコースで、この土地でしか味わえないひと時をお届けします。
-                    </p>
-                </div>
-
-                <div class="cuisine-points">
-                    <div class="cuisine-point">
-                        <h3 class="cuisine-point-title">薪の火を取り入れる</h3>
-                        <p>コースには、白バイ貝や鹿肉などを薪の火で焼き上げる皿を組み込んでいます。焼き目と薪の香りを重ねて仕上げます。</p>
-                    </div>
-                    <div class="cuisine-point">
-                        <h3 class="cuisine-point-title">生産者から直接仕入れる</h3>
-                        <p>食材は生産者から直接仕入れ、野菜やハーブは収穫してすぐのものを使います。畑の様子に合わせて、皿の内容も日々変わります。</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="wrap cuisine-below reveal">
-                <div class="cuisine-gallery">
-                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-amuse-flower.webp" alt="食用花をあしらったアミューズ" width="750" height="1000" loading="lazy">
-                        <figcaption>食用花のアミューズ</figcaption>
-                    </figure>
-                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-06.webp" alt="隠岐の島岩牡蠣/ロメインレタス" width="400" height="400" loading="lazy">
-                        <figcaption>隠岐の島岩牡蠣 / ロメインレタス</figcaption>
-                    </figure>
-                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-01.webp" alt="穴子/マジヤクリ/大山リーフ/セロリ" width="400" height="400" loading="lazy">
-                        <figcaption>穴子 / マジヤクリ / 大山リーフ / セロリ</figcaption>
-                    </figure>                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-pasta.webp" alt="牛骨スープと大山小麦の自家製パスタ" width="750" height="1000" loading="lazy">
-                        <figcaption>牛骨スープ / 大山小麦の自家製パスタ</figcaption>
-                    </figure>
-                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-beef.webp" alt="熟成鹿肉の薪火焼" width="750" height="1000" loading="lazy">
-                        <figcaption>熟成鹿肉の薪火焼</figcaption>
-                    </figure>                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-04.webp" alt="無花果の葉のブランマンジェ/ラム酒のアイス" width="400" height="400" loading="lazy">
-                        <figcaption>無花果の葉のブランマンジェ / ラム酒のアイス</figcaption>
-                    </figure>
-                </div>
-                <a href="https://www.instagram.com/scene_sanin/" target="_blank" rel="noopener" class="cuisine-ig-link">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                    @scene_sanin
-                </a>
-                <p class="cuisine-note cuisine-note-end">※レストランはコース料理のみのご提供となります。</p>
-            </div>
-
-            <div class="wrap reveal">
-                <div class="course-menu">
-                <div class="course-block">
-                    <h3 class="course-heading">コースのご案内</h3>
-                    <dl class="course-list">
-                        <div class="course-row">
-                            <dt>ランチコース</dt><dd class="course-leader" aria-hidden="true"></dd><dd class="course-price">13,200円<small>（税込）</small></dd>
-                            <dd class="course-detail">料理7品、デセール2品、お茶菓子3種、自家製サワードゥ</dd>
-                        </div>
-                        <div class="course-row">
-                            <dt>ディナーコース</dt><dd class="course-leader" aria-hidden="true"></dd><dd class="course-price">16,500円<small>（税込）</small></dd>
-                            <dd class="course-detail">料理8品、デセール2品、お茶菓子3種、自家製サワードゥ</dd>
-                        </div>
-                    </dl>
-                    <p class="course-note">昼と夜で料理の内容は基本的に同じです。<br>ランチは料理が1品少ない構成になります。</p>
-                    <p class="course-reserve">ご宿泊の方の夕食は、事前のご予約が必要です。</p>
-                </div>
-
-                <div class="menu-block">
-                    <h3 class="menu-heading">お品書きの一例</h3>
-                    <p class="menu-season">2026年 秋</p>
-                    <dl class="menu-list">
-                        <div class="menu-item"><dt>伯耆大山786m</dt><dd>786mはレストランの標高。周辺で採れる食材で作る一皿です。黒文字の香りを移したベシャメルと山椒の葉を包んだ、揚げパンのような料理。</dd></div>
-                        <div class="menu-item"><dt>大山こむぎ</dt><dd>小麦粉・塩・水と大山こむぎの酵母（サワー種）だけで焼いた自家製サワードゥを温かいフレンチトーストにし、鯵とハーブのタルタルを合わせて。</dd></div>
-                        <div class="menu-item"><dt>坂田農園</dt><dd>大山町の農家・坂田裕明さんの畑で収穫した野菜とハーブの一皿。食材は日々変わり、決まった形はありません。</dd></div>
-                        <div class="menu-item"><dt>白螺</dt><dd>昆布締めした白バイ貝とブロッコリーを薪火で焼き上げ、発酵させた蕪、ブロッコリーと貝出汁のピュレ、貝出汁と白ワインを泡立てたソース、炭化させた柚子の皮を添えて。</dd></div>
-                        <div class="menu-item"><dt>穴子</dt><dd>米粉で揚げた穴子のフリットと、穴子と白葱のつくね。穴子と蜆の出汁のコンソメに、焼き海苔とセロリのオイルを合わせて。</dd></div>
-                        <div class="menu-item"><dt>地美恵</dt><dd>奥大山地美恵から届く猪。端肉の肉団子に、糠漬けにしたビーツの果汁と刻んだビーツを合わせたソース。</dd></div>
-                        <div class="menu-item"><dt>大山おこわ</dt><dd>乾燥キノコの出汁で炊き上げ、薪火で香りをつけた松葉蟹と原木キノコを合わせたおこわ。松葉蟹のスープとともに。</dd></div>
-                        <div class="menu-item"><dt>柿<span class="menu-tag">デセール</span></dt><dd>北栄町のあんぽ柿と輝太郎柿に、日本酒のグラニテとヘーゼルナッツのアイス。</dd></div>
-                        <div class="menu-item"><dt>黒文字<span class="menu-tag">デセール</span></dt><dd>黒文字のキャラメルアイスと黒文字のリオレに、キャラメリゼした和梨のピュレ。</dd></div>
-                    </dl>
-                    <p class="menu-note">季節と仕入れにより、内容は日々変わります。</p>
-                </div>
-                </div>
-            </div>
-
-            <div class="wrap reveal">
-                <div class="chef-block">
-                    <span class="chef-label">料理長</span>
-                    <h3 class="chef-name">前田 帆貴<span class="chef-name-en">Hotaka Maeda</span></h3>
-                    <p class="chef-bio">鳥取県出身の料理人。東京のビストロで料理長を務めた後、ミシュラン星付きレストランでも研鑽を積み、フレンチの技法と食材への向き合い方を磨いてきました。自身の料理はまだ道半ばと考え、故郷・山陰の食材と真摯に向き合いながら、より良い一皿を目指し続けています。</p>
-                    <p class="chef-quote">「その日の山陰を、一皿に」</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="rooms" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">客室</span>
-                <h2 class="heading-lg">静けさに浸る<br>3つの客室</h2>
-                <p class="text-muted-block" style="max-width: 640px;">
-                    食事の余韻と大山の静けさに浸るための、3つの客室。過度な装飾は設けず、窓から切り取られる森の景色と、深呼吸できる余白をご用意しました。
-                </p>
-            </div>
-
-            <div class="wrap reveal">
-                <div class="rooms-list">
-
-                    <article class="room-card">
-                        <div class="room-card-media duo">
-                            <figure class="room-photo">
-                                <img src="./assets/images/room-010.webp" alt="客室010 ツインベッドの内観" width="1400" height="1051" loading="lazy">
-                                <figcaption>客室（ツイン）</figcaption>
-                            </figure>
-                            <figure class="room-photo">
-                                <img src="./assets/images/room-010-bath.webp" alt="客室010の宿泊者だけが使える貸切風呂。廊下を挟んだ向かいにある室内の陶器風呂" width="1400" height="1051" loading="lazy">
-                                <figcaption>貸切風呂（廊下の向かい）</figcaption>
-                            </figure>
-                        </div>
-                        <div class="room-card-body">
-                            <span class="room-eyebrow">客室 010</span>
-                            <h3 class="room-name">廊下の向かいに<br>貸切の陶器風呂</h3>
-                            <p class="text-muted-block">客室を出て、廊下を挟んだ向かい側に、010にご宿泊の方だけがお使いいただける貸切風呂があります。ゆったりとした陶器の浴槽を据えた室内の風呂で、露天ではありませんが、鍵をかけて一室まるごと貸切でお使いいただけます。滞在中は時間を決めずにご自由にどうぞ。</p>
-                            <ul class="room-spec">
-                                <li><span class="spec-label">ベッド</span><span>ツイン＋エキストラベッド（最大3名様）</span></li>
-                                <li><span class="spec-label">風呂</span><span>貸切の陶器風呂（010宿泊者専用／廊下の向かい・室内／露天ではありません）</span></li>
-                                <li><span class="spec-label">水回り</span><span>シャワー・トイレ（室内）</span></li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="room-card reverse">
-                        <div class="room-card-media">
-                            <figure class="room-photo">
-                                <img src="./assets/images/room-020.webp" alt="客室020 ダブルベッドの内観" width="901" height="1200" loading="lazy">
-                            </figure>
-                        </div>
-                        <div class="room-card-body">
-                            <span class="room-eyebrow">客室 020</span>
-                            <h3 class="room-name">ふたりのための<br>静かなひと部屋</h3>
-                            <p class="text-muted-block">ダブルベッドをひとつ備えた、シンプルな客室。余計なものを削ぎ落とし、ただ心地よく眠るためだけの空間です。</p>
-                            <ul class="room-spec">
-                                <li><span class="spec-label">ベッド</span><span>ダブルベッド × 1（1〜2名様）</span></li>
-                                <li><span class="spec-label">水回り</span><span>シャワー・トイレ（室内）</span></li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="room-card">
-                        <div class="room-card-media">
-                            <figure class="room-photo">
-                                <img src="./assets/images/room-030.webp" alt="客室030 ツインベッドの内観" width="1400" height="1051" loading="lazy">
-                            </figure>
-                        </div>
-                        <div class="room-card-body">
-                            <span class="room-eyebrow">客室 030</span>
-                            <h3 class="room-name">余白を楽しむ<br>ツインの客室</h3>
-                            <p class="text-muted-block">ツインベッドにエキストラベッドを加え、最大3名様までご利用いただける客室。窓辺で森の気配を感じながら、ゆっくりとお休みいただけます。</p>
-                            <ul class="room-spec">
-                                <li><span class="spec-label">ベッド</span><span>ツイン＋エキストラベッド（最大3名様）</span></li>
-                                <li><span class="spec-label">水回り</span><span>シャワー・トイレ（浴槽はありません）</span></li>
-                            </ul>
-                        </div>
-                    </article>
-
-                </div>
-
-                <div class="rooms-common rooms-common--duo">
-                    <div class="rooms-common-media">
-                        <figure class="room-photo room-photo--shower">
-                            <img src="./assets/images/room-shower.webp" alt="全室共通の洗面台・トイレ・シャワールーム" width="825" height="1100" loading="lazy">
-                            <figcaption>洗面台・トイレ</figcaption>
-                        </figure>
-                        <figure class="room-photo room-photo--shower">
-                            <img src="./assets/images/amenities.webp" alt="洗面台に用意したタオル・パジャマ・歯ブラシなどのアメニティ" width="1050" height="1399" loading="lazy">
-                            <figcaption>アメニティ</figcaption>
-                        </figure>
-                    </div>
-                    <div class="rooms-common-body">
-                        <h3 class="room-name">全室共通の水回りとアメニティ</h3>
-                        <p class="text-muted-block">全室に洗面台・シャワールーム・トイレを備えています。浴槽があるのは、010にご宿泊の方専用の貸切風呂（廊下の向かいにある室内の陶器風呂）だけです。その他の客室はシャワーのみとなります。</p>
-                        <ul class="room-spec">
-                            <li><span class="spec-label">水回り</span><span>洗面台・シャワールーム・トイレ（全室・室内）</span></li>
-                            <li><span class="spec-label">アメニティ</span><span><span class="phrase">歯ブラシ、ヘアブラシ、髭剃り、シャワーキャップ</span><br><span class="phrase">シャンプー・コンディショナー・ボディソープ</span><br><span class="phrase">スキンケアセット（クレンジングオイル・洗顔料・化粧水・乳液）</span><br><span class="phrase">ビューティーセット（コットン・綿棒）</span><br><span class="phrase">タオル、パジャマ</span></span></li>
-                            <li><span class="spec-label">備品</span><span>ドライヤー、冷蔵庫（48L）、テレビ、Wi-Fi</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="breakfast-stay">
-                    <figure class="breakfast-photo">
-                        <img src="./assets/images/breakfast.webp" alt="朝食の一例。木のトレーに小鉢5種、蒸籠の蒸し野菜、しじみのおすまし、ごはん" width="800" height="800" loading="lazy">
-                        <figcaption>朝食の一例</figcaption>
-                    </figure>
-                    <div class="breakfast-stay-body">
-                        <h3 class="room-name">ご宿泊の方の朝食<span class="phrase">（追加オプション）</span></h3>
-                        <p class="text-muted-block">地元の食材を中心にした和朝食を、ご宿泊の方に追加オプションでご用意しています。</p>
-                        <ul class="room-spec">
-                            <li><span class="spec-label">内容</span><span>鳥取県産のお米を炊いたごはん、宍道湖の大粒しじみのおすまし、大山町の無農薬野菜を蒸した一皿、季節の野菜や山陰の魚を使った小鉢5種</span></li>
-                            <li><span class="spec-label">料金</span><span>1名3,300円（税込）</span></li>
-                            <li><span class="spec-label">お申し込み</span><span>事前のご予約が必要です。<br>ご予約後、宿泊日の3日前までに、ご予約者名・宿泊日・人数をメールでお知らせください。<br><span class="phrase"><a href="mailto:scene_reservation@npo-yui.com">scene_reservation@npo-yui.com</a></span></span></li>
-                            <li><span class="spec-label">休止期間</span><span>2026年12月29日（火）〜2027年1月10日（日）のご宿泊は、朝食のご用意を休止いたします</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="facilities">
-                    <h3 class="room-name">館内の設備</h3>
-                    <div class="facilities-media">
-                        <figure class="room-photo">
-                            <img src="./assets/images/exterior-day.webp" alt="昼のscène外観。森に囲まれた平屋の建物" width="1600" height="1201" loading="lazy">
-                            <figcaption>外観</figcaption>
-                        </figure>
-                        <figure class="room-photo">
-                            <img src="./assets/images/facility-restaurant.webp" alt="夕食・朝食をお召し上がりいただくレストランの内観" width="1050" height="1400" loading="lazy">
-                            <figcaption>レストラン</figcaption>
-                        </figure>
-                        <figure class="room-photo">
-                            <img src="./assets/images/interior-stainedglass.webp" alt="館内の木の壁にはめ込んだ、月と大山を描いたステンドグラス" width="1050" height="1399" loading="lazy">
-                            <figcaption>館内</figcaption>
-                        </figure>
-                    </div>
-                    <ul class="room-spec">
-                        <li><span class="spec-label">レストラン</span><span>夕食・朝食はレストランでお召し上がりいただきます。いずれもオプションで、事前のご予約が必要です。素泊まりも承ります（ディナーコースは18:00からのスタートとなります）。</span></li>
-                        <li><span class="spec-label">フロント</span><span>ソファーを置いた、くつろぎのスペースがあります。</span></li>
-                        <li><span class="spec-label">コーヒー</span><span>客室前にコーヒーマシンを設置しています。ご自由にお使いください。</span></li>
-                        <li><span class="spec-label">ミニバー</span><span>客室前の冷蔵庫にビール・ソフトドリンクをご用意しています（有料・代金は料金箱へ）。</span></li>
-                        <li><span class="spec-label">貸切風呂</span><span>010にご宿泊の方専用の陶器風呂（廊下の向かい）</span></li>
-                        <li><span class="spec-label">Wi-Fi</span><span>全館でご利用いただけます。</span></li>
-                        <li><span class="spec-label">駐車場</span><span>建物前に2台分（無料）。12月後半〜3月初旬は4輪駆動車でないと、ほとんどの場合出入りできません。</span></li>
-                        <li><span class="spec-label">時間</span><span>チェックイン 15:00〜22:00／チェックアウト 10:00</span></li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="news" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">お知らせ</span>
-                <div id="newsList">
-                    <button type="button" class="list-row"
+<section id="news" class="plain news"><h2>お知らせ</h2><div id="newsList"><button type="button" class="list-row"
                         data-title="大山スキー場 2026-2027シーズンの営業予定とリフト券"
                         data-date="2026.12.26"
                         data-content="大山のスキー場は今シーズンから「大山マウンテンリゾート」（旧だいせんホワイトリゾート）に名前が変わりました。<br><br>オープンは12月28日（月）9:00の予定で、リフト1日券は大人6,300円です。1日券の5枚綴り（23,000円）は12月31日までの販売です。<br><br>くわしくは<a href='guides/daisen-ski-2026-2027.html'>こちらの記事</a>にまとめました。">
                         <span class="list-date">2026.12.26</span>
                         <span class="list-title">大山スキー場 2026-2027シーズンの営業予定とリフト券</span>
-                        <span class="list-arrow" aria-hidden="true">→</span>
                     </button>
 
                     <button type="button" class="list-row"
@@ -575,7 +456,6 @@
                         data-content="scèneでは現在、一緒に働くスタッフを募集しております。<br><br>【応募資格】<br>年齢、勤務経験は問いませんが、調理全般や丁寧な接客が出来る方を求めています。<br>※採用前に研修として3日間（20時間）の勤務をお願いしております。<br><br>詳しい内容はメールよりご説明いたします。ご興味のある方はお気軽にご連絡ください。">
                         <span class="list-date">2025.12.21</span>
                         <span class="list-title">スタッフ募集のお知らせ</span>
-                        <span class="list-arrow" aria-hidden="true">→</span>
                     </button>
 
                     <button type="button" class="list-row"
@@ -584,7 +464,6 @@
                         data-content="scèneの公式サイトをリニューアルしました。<br>scèneの世界観をより深く感じていただけるようにサイト内容を改善してまいります。<br>今後も季節のメニューなど、大山の麓から最新の情報を発信していく予定です。">
                         <span class="list-date">2025.12.21</span>
                         <span class="list-title">公式サイトリリースのお知らせ</span>
-                        <span class="list-arrow" aria-hidden="true">→</span>
                     </button>
 
                     <button type="button" class="list-row"
@@ -593,42 +472,11 @@
                         data-content="この度、大山参道にて scène をオープンいたしました。<br>レストランに加え、静かな森の中で料理の余韻を楽しんでいただける客室も備えています。<br><br>scène（セヌ）とは、場面、光景、舞台などを意味する言葉です。<br>過去、そしてこれから紡がれていく山陰の歴史を一つの物語と捉え、ゲストが来店されるその日の山陰を「1シーン」として皿の上で表現します。<br><br>鳥取・島根の豊かな食材と、その瞬間の感性を感じていただけるよう、スタッフ一同誠心誠意つとめて参ります。<br>皆様のご来店を心よりお待ちしております。">
                         <span class="list-date">2024.10.10</span>
                         <span class="list-title">scène オープンのお知らせ</span>
-                        <span class="list-arrow" aria-hidden="true">→</span>
-                    </button>
-                </div>
-            </div>
-        </section>
-
-        <section id="faq" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">よくあるご質問</span>
-                <div class="faq-wrap">
-                    <details><summary><span class="faq-q">お子様は利用できますか？</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">コース料理の特性上、9歳以上のお子様よりご利用いただけます。幼いお子様連れの場合は、事前にご相談ください。</div></details>
-                    <details><summary><span class="faq-q">食事の内容はどのようなものですか？</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">山陰の海・山・里が育んだ食材を使ったフレンチのコース料理です。隠岐の島の岩牡蠣、宍道湖の蜆、木次乳業のチーズ、毎朝収穫した畑の野菜やハーブなど、その日の山陰の「情景」を一皿に表現します。</div></details>
-                    <details><summary><span class="faq-q">アレルギーがあります。対応できますか？</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">ご予約の際に事前にお知らせください。可能な範囲で対応いたします。アレルギーの種類や程度によってはお断りする場合もございますので、あらかじめご了承ください。</div></details>
-                    <details><summary><span class="faq-q">チェックインは何時から何時までですか？</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">チェックインは15:00から22:00までです。ディナー付きプランをご予約のお客様は、ディナーコースが18:00からのスタートとなりますので、それまでにチェックインをお願いしております。素泊まりのお客様で22:00以降のご到着になりそうな場合も、事前にご連絡をいただければ可能な限り対応いたしますので、お早めにお知らせください。ご連絡なく22:00を過ぎてのご到着は、対応できないことがございます。</div></details>
-                    <details><summary><span class="faq-q">チェックアウトは何時ですか？</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">チェックアウトは10:00です。</div></details>
-                    <details><summary><span class="faq-q">夕食・朝食は付けられますか？</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">夕食・朝食はいずれもオプションで、事前のご予約が必要です。朝食は1名3,300円（税込）です（2026年12月29日（火）〜2027年1月10日（日）のご宿泊は、朝食のご用意を休止いたします）。館内のレストランでお召し上がりいただけます。食事なしの素泊まりも承ります。</div></details>
-                    <details><summary><span class="faq-q">キャンセルポリシーを教えてください。</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">キャンセルポリシーは予約方法ごとの規定に準じます（ディナーはTableCheck、宿泊は公式予約システムまたは各予約サイト）。詳細は予約時にご確認ください。</div></details>
-                    <details><summary><span class="faq-q">駐車場はありますか？</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">建物前に2台分の無料駐車スペースをご用意しています。12月後半〜3月初旬は、雪のため、4輪駆動車でないと、建物の前にも近隣の無料駐車場にも、ほとんどの場合出入りできません。参道の坂を上れないときは、有料駐車場だけのご案内になります。</div></details>
-                    <details><summary><span class="faq-q">米子駅・米子鬼太郎空港からのアクセスを教えてください。</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">JR米子駅から日本交通バス「大山寺」行きにご乗車いただき、約50分で大山寺バス停へ。そこから徒歩約5分です。お車の場合は米子自動車道「溝口IC」から約20分です。</div></details>
-                    <details><summary><span class="faq-q">ディナーのみの利用はできますか？</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">はい、宿泊なしのディナーのみでもご利用いただけます。ご予約はTableCheckからお申し込みください。</div></details>
-                    <details><summary><span class="faq-q">冬の積雪・凍結時のアクセスはどうなりますか？</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">大山は豪雪地帯です。冬季（11月〜3月頃）は積雪・路面凍結の可能性があります。スタッドレスタイヤまたはチェーンをご用意の上、余裕をもってお越しください。バスは運行していますが、天候によって遅延する場合があります。</div></details>
-                    <details><summary><span class="faq-q">周辺の観光スポットを教えてください。</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">大山参道沿いに位置するため、大山寺・大神山神社奥宮（徒歩圏内）が近く、四季折々の自然を楽しめます。皆生温泉は車で約30分、境港の水木しげるロードは約1時間です。詳しくは<a href="/guides/daisen-area-guide.html" style="color:#c8b88a;">大山周辺の観光ガイド</a>をご覧ください。</div></details>
-                    <details><summary><span class="faq-q">客室の設備を教えてください。</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">全3室に洗面台・シャワールーム・トイレ、Wi-Fi、冷蔵庫（48L）、テレビ、ドライヤーを備えています。アメニティは、歯ブラシ、シャンプー・コンディショナー・ボディソープ、スキンケアセット（クレンジングオイル・洗顔料・化粧水・乳液）、ヘアブラシ、髭剃り、ビューティーセット（コットン・綿棒）、シャワーキャップ、タオル、パジャマをご用意しています。客室前にはコーヒーマシンとミニバー（ビール・ソフトドリンク、有料）があります。</div></details>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">お問い合わせ</span>
-                <div class="contact-wrap">
-                    <p class="contact-intro">
-                        ご予約以外のお問い合わせは<br>こちらのフォームよりお願いいたします。
-                    </p>
-
-                    <form
+                    </button></div></section>
+<section id="faq" class="plain faq"><h2>よくあるご質問</h2><div><details><summary><span class="faq-q">お子様は利用できますか？</span></summary><div class="faq-a">コース料理の特性上、9歳以上のお子様よりご利用いただけます。幼いお子様連れの場合は、事前にご相談ください。</div></details><details><summary><span class="faq-q">食事の内容はどのようなものですか？</span></summary><div class="faq-a">山陰の海・山・里が育んだ食材を使ったフレンチのコース料理です。隠岐の島の岩牡蠣、宍道湖の蜆、木次乳業のチーズ、毎朝収穫した畑の野菜やハーブなど、その日の山陰の「情景」を一皿に表現します。</div></details><details><summary><span class="faq-q">アレルギーがあります。対応できますか？</span></summary><div class="faq-a">ご予約の際に事前にお知らせください。可能な範囲で対応いたします。アレルギーの種類や程度によってはお断りする場合もございますので、あらかじめご了承ください。</div></details><details><summary><span class="faq-q">チェックインは何時から何時までですか？</span></summary><div class="faq-a">チェックインは15:00から22:00までです。ディナー付きプランをご予約のお客様は、ディナーコースが18:00からのスタートとなりますので、それまでにチェックインをお願いしております。素泊まりのお客様で22:00以降のご到着になりそうな場合も、事前にご連絡をいただければ可能な限り対応いたしますので、お早めにお知らせください。ご連絡なく22:00を過ぎてのご到着は、対応できないことがございます。</div></details><details><summary><span class="faq-q">チェックアウトは何時ですか？</span></summary><div class="faq-a">チェックアウトは10:00です。</div></details><details><summary><span class="faq-q">夕食・朝食は付けられますか？</span></summary><div class="faq-a">夕食・朝食はいずれもオプションで、事前のご予約が必要です。朝食は1名3,300円（税込）です（2026年12月29日（火）〜2027年1月10日（日）のご宿泊は、朝食のご用意を休止いたします）。館内のレストランでお召し上がりいただけます。食事なしの素泊まりも承ります。</div></details><details><summary><span class="faq-q">キャンセルポリシーを教えてください。</span></summary><div class="faq-a">キャンセルポリシーは予約方法ごとの規定に準じます（ディナーはTableCheck、宿泊は公式予約システムまたは各予約サイト）。詳細は予約時にご確認ください。</div></details><details><summary><span class="faq-q">駐車場はありますか？</span></summary><div class="faq-a">建物前に2台分の無料駐車スペースをご用意しています。12月後半〜3月初旬は、雪のため、4輪駆動車でないと、建物の前にも近隣の無料駐車場にも、ほとんどの場合出入りできません。参道の坂を上れないときは、有料駐車場だけのご案内になります。</div></details><details><summary><span class="faq-q">米子駅・米子鬼太郎空港からのアクセスを教えてください。</span></summary><div class="faq-a">JR米子駅から日本交通バス「大山寺」行きにご乗車いただき、約50分で大山寺バス停へ。そこから徒歩約5分です。お車の場合は米子自動車道「溝口IC」から約20分です。</div></details><details><summary><span class="faq-q">ディナーのみの利用はできますか？</span></summary><div class="faq-a">はい、宿泊なしのディナーのみでもご利用いただけます。ご予約はTableCheckからお申し込みください。</div></details><details><summary><span class="faq-q">冬の積雪・凍結時のアクセスはどうなりますか？</span></summary><div class="faq-a">大山は豪雪地帯です。冬季（11月〜3月頃）は積雪・路面凍結の可能性があります。スタッドレスタイヤまたはチェーンをご用意の上、余裕をもってお越しください。バスは運行していますが、天候によって遅延する場合があります。</div></details><details><summary><span class="faq-q">周辺の観光スポットを教えてください。</span></summary><div class="faq-a">大山参道沿いに位置するため、大山寺・大神山神社奥宮（徒歩圏内）が近く、四季折々の自然を楽しめます。皆生温泉は車で約30分、境港の水木しげるロードは約1時間です。詳しくは<a href="./guides/daisen-area-guide.html">大山周辺の観光ガイド</a>をご覧ください。</div></details><details><summary><span class="faq-q">客室の設備を教えてください。</span></summary><div class="faq-a">全3室に洗面台・シャワールーム・トイレ、Wi-Fi、冷蔵庫（48L）、テレビ、ドライヤーを備えています。アメニティは、歯ブラシ、シャンプー・コンディショナー・ボディソープ、スキンケアセット（クレンジングオイル・洗顔料・化粧水・乳液）、ヘアブラシ、髭剃り、ビューティーセット（コットン・綿棒）、シャワーキャップ、タオル、パジャマをご用意しています。客室前にはコーヒーマシンとミニバー（ビール・ソフトドリンク、有料）があります。</div></details></div></section>
+<section id="contact" class="plain contact"><h2>お問い合わせ</h2><div>
+  <p class="contact-intro">ご予約以外のお問い合わせは、こちらのフォームよりお願いいたします。</p>
+  <form
                         action="https://script.google.com/macros/s/AKfycbwxBMcrF8WqforUQpMKiCgtCyzH1T1CFDmhw1XUyOj-xD2nZg600c5z8auWpPnGT-Pp/exec"
                         method="POST"
                         target="hidden_iframe"
@@ -680,91 +528,19 @@
                         お問い合わせありがとうございます。<br>内容を確認後、担当者よりご連絡いたします。<br>
                         <span class="form-note">※通常2〜3日以内に担当者よりご返信いたします。</span>
                     </div>
-                </div>
-            </div>
-        </section>
+</div></section>
+<script>var submitted = false;</script>
+<iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted) {document.querySelector('form').style.display='none'; document.getElementById('formMessage').style.display='block';}"></iframe>
+</main>
 
-        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted) {document.querySelector('form').style.display='none'; document.getElementById('formMessage').style.display='block';}"></iframe>
-        <script>var submitted = false;</script>
-
-        <section id="access" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">アクセス</span>
-
-                <div class="access-gallery">
-                    <figure class="access-photo">
-                        <img src="./assets/images/main.webp" alt="夜のscène外観。星空の下、森の中で窓に灯りがともる佇まい" width="2400" height="1792" loading="lazy">
-                    </figure>
-                </div>
-
-                <div class="access-layout-grid">
-
-                    <div class="access-info">
-                        <h2 class="access-title">scène<span class="name-tag"><span class="sr-only"> | </span>Restaurant &amp; Stay</span></h2>
-                        <div class="access-details">
-                            <p>〒689-3318 鳥取県西伯郡大山町大山115-7</p>
-                            <p class="access-direction">お車<br>米子自動車道「溝口IC」より約20分</p>
-                            <p class="access-direction">駐車場<br>建物の目の前に2台分（先着順・無料）<br>満車の場合はスタッフへお声がけください。<br>近隣の無料駐車場をご案内いたします。</p>
-                            <p class="access-direction">冬の駐車場（12月後半〜3月初旬）<br>雪のため、4輪駆動車でないと、建物の前にも近隣の無料駐車場にも、ほとんどの場合出入りできません。参道の坂を上れないときは、有料駐車場だけのご案内になります。</p>
-                            <p class="access-direction">公共交通機関<br>JR米子駅より日交バス「大山寺」行 約50分<br>「大山寺」バス停下車 徒歩5分</p>
-                            <p class="access-direction">お問い合わせ<br><a href="mailto:scene_reservation@npo-yui.com">scene_reservation@npo-yui.com</a></p>
-                        </div>
-                        <a href="https://www.google.com/maps?cid=9849888382189316459" target="_blank" rel="noopener" class="btn-outline-subtle">Google Mapsで開く</a>
-                    </div>
-
-                    <div class="access-map">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3246.543026338573!2d133.5350!3d35.3920!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3556885366453959%3A0xc6657c66705600c0!2z44CSNjg5LTMzMTgg6bOl5Y-W55yM6KW_5L-v6YKh5aSn5bGx55S65aSn5bGx!5e0!3m2!1sja!2sjp!4v1703162700000!5m2!1sja!2sjp"
-                            width="100%"
-                            height="100%"
-                            style="border:0; width:100%; height:100%;"
-                            allowfullscreen=""
-                            loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade"
-                            title="scèneの所在地 - 鳥取県大山町">
-                        </iframe>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="wrap footer-inner">
-            <div>
-                <span class="footer-brand">scène<span class="name-tag"><span class="sr-only"> | </span>Restaurant &amp; Stay</span></span>
-                <p class="footer-tagline">鳥取県大山町、森の中のレストラン</p>
-            </div>
-            <nav class="footer-nav" aria-label="フッターナビゲーション">
-                <a href="#concept">お店について</a>
-                <a href="#cuisine">料理</a>
-                <a href="#rooms">客室</a>
-                <a href="#faq">よくあるご質問</a>
-                <a href="#contact">お問い合わせ</a>
-                <a href="./guides/daisen-area-guide.html">観光ガイド</a>
-            </nav>
-            <div class="footer-copy">© scène | Restaurant &amp; Stay</div>
-        </div>
-    </footer>
-
-    <div class="cta-fixed-wrap">
-        <a href="https://www.tablecheck.com/ja/scene-sanin" target="_blank" class="cta-fixed cta-dining" rel="noopener" aria-label="食事の予約 - TableCheck">
-            <span class="cta-main">食事を予約</span>
-            <span class="cta-sub">Reserve Dining</span>
-        </a>
-        <a href="https://airhost128803.airhost.co/ja" target="_blank" class="cta-fixed cta-stay" rel="noopener" aria-label="宿泊の予約 - 公式予約">
-            <span class="cta-main">宿泊空室を確認</span>
-            <span class="cta-sub">Room Availability</span>
-        </a>
-    </div>
-
-    <div class="modal-overlay" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-        <div class="modal-content">
-            <button class="modal-close" aria-label="閉じる">×</button>
-            <div id="modalBody"></div>
-        </div>
-    </div>
-
-    <script src="./assets/js/script.js"></script>
+<footer class="footer">
+  <p class="footer-brand">scène<small>Restaurant &amp; Stay</small></p>
+  <p>鳥取県大山町、森の中のレストラン</p>
+  <nav aria-label="フッターナビゲーション"><a href="#cuisine">料理</a><a href="#menu">お品書きとコース</a><a href="#concept">お店について</a><a href="#rooms">客室</a><a href="#news">お知らせ</a><a href="#faq">よくあるご質問</a><a href="#contact">お問い合わせ</a><a href="#access">アクセス</a><a href="./guides/daisen-area-guide.html">観光ガイド</a></nav>
+  <p class="footer-copy">© scène | Restaurant &amp; Stay</p>
+</footer>
+<div class="cta-fixed"><a class="btn-stone" href="https://www.tablecheck.com/ja/scene-sanin" target="_blank" rel="noopener">食事を予約</a><a class="btn-dark" href="https://airhost128803.airhost.co/ja" target="_blank" rel="noopener">宿泊の空室</a></div>
+<div class="modal-overlay" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-content"><button class="modal-close" aria-label="閉じる">閉じる</button><div id="modalBody"></div></div></div>
+<script src="./assets/js/script.js"></script>
 </body>
 </html>
