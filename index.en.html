@@ -6,7 +6,7 @@
 
     <title>scène | Restaurant &amp; Stay – A French Restaurant with Rooms in the Forest of Daisen, Tottori</title>
     <meta name="description" content="Nestled in the forest of Daisen, scène | Restaurant &amp; Stay is a restaurant that expresses the nature of Daisen, the character of the San'in region, and the turning of the seasons, one plate at a time. After the meal, you can also spend the night in the forest.">
-    <meta name="theme-color" content="#0f0f0f">
+    <meta name="theme-color" content="#100b08">
 
     <link rel="canonical" href="https://scene-daisen.com/index.en.html">
     <link rel="alternate" hreflang="ja" href="https://scene-daisen.com/">
@@ -21,7 +21,7 @@
     <meta property="og:description" content="A restaurant that expresses the nature of Daisen and the seasons of San'in, one plate at a time. After the meal, spend the night in the forest of Daisen.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://scene-daisen.com/index.en.html">
-    <meta property="og:image" content="https://scene-daisen.com/assets/images/main.webp">
+    <meta property="og:image" content="https://scene-daisen.com/assets/images/top/og.jpg">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:site_name" content="scène | Restaurant &amp; Stay">
@@ -29,23 +29,17 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="scène | Restaurant &amp; Stay – French Restaurant with Rooms in Daisen, Tottori">
     <meta name="twitter:description" content="A restaurant that expresses the nature of Daisen and the seasons of San'in, one plate at a time. Traveling for the sake of the meal.">
-    <meta name="twitter:image" content="https://scene-daisen.com/assets/images/main.webp">
+    <meta name="twitter:image" content="https://scene-daisen.com/assets/images/top/og.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Klee+One:wght@400;600&family=Shippori+Mincho:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique:wght@400;500;700&family=Shippori+Mincho:wght@500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <link rel="preload" as="image" href="./assets/images/hero-poster.webp" fetchpriority="high">
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preload" as="image" href="./assets/images/top/plate-fish.webp" imagesrcset="./assets/images/top/plate-fish-s.webp 900w, ./assets/images/top/plate-fish.webp 1536w" imagesizes="(max-width:899px) 100vw, 54vw" fetchpriority="high">
+    <link rel="stylesheet" href="./assets/css/top.css">
 
     <link rel="icon" href="./assets/images/favicon.png">
     <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png">
-
-    <style>
-        /* English Specific Adjustments — 言語固有の上書きのみ（共通ルールは style.css に統合） */
-        body { font-family: 'Noto Sans JP', sans-serif; }
-        p { line-height: 1.8; letter-spacing: 0.05em; }
-    </style>
 
     <!-- Structured Data: @graph (WebSite + Restaurant/LodgingBusiness + FAQPage) -->
     <script type="application/ld+json">
@@ -65,7 +59,7 @@
                 "@id": "https://scene-daisen.com/#restaurant",
                 "name": "scène | Restaurant & Stay",
                 "alternateName": ["セヌ", "Scène", "Scene"],
-                "image": "https://scene-daisen.com/assets/images/main.webp",
+                "image": "https://scene-daisen.com/assets/images/top/og.jpg",
                 "url": "https://scene-daisen.com/index.en.html",
                 "description": "A French restaurant with rooms in Daisen, Tottori. Seasonal course cuisine with San'in ingredients, and quiet guest rooms in the forest.",
                 "address": {
@@ -226,353 +220,232 @@
     <!-- ===== HM Analytics END ===== -->
 </head>
 <body>
-    <div class="noise-overlay"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a href="./index.en.html" class="brand">scène</a>
+  <nav class="nav-desktop" aria-label="Main navigation"><a href="#cuisine">Cuisine</a><a href="#menu">Menu &amp; courses</a><a href="#concept">Concept</a><a href="#rooms">Rooms</a><a href="#news">News</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#access">Access</a><a href="./en/guides/daisen-area-guide.html">Area guide</a></nav>
+  <div class="lang"><a href="./index.html">JP</a><a href="./index.en.html" aria-current="page">EN</a><a href="./zh/">中文</a></div>
+  <a class="btn-stone head-cta" href="https://www.tablecheck.com/en/scene-sanin" target="_blank" rel="noopener">Reserve dining</a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation"><a href="#cuisine" onclick="toggleMenu()">Cuisine</a><a href="#menu" onclick="toggleMenu()">Menu &amp; courses</a><a href="#concept" onclick="toggleMenu()">Concept</a><a href="#rooms" onclick="toggleMenu()">Rooms</a><a href="#news" onclick="toggleMenu()">News</a><a href="#faq" onclick="toggleMenu()">FAQ</a><a href="#contact" onclick="toggleMenu()">Contact</a><a href="#access" onclick="toggleMenu()">Access</a><a href="./en/guides/daisen-area-guide.html" onclick="toggleMenu()">Area guide</a><div class="lang"><a href="./index.html">JP</a><a href="./index.en.html" aria-current="page">EN</a><a href="./zh/">中文</a></div></nav>
 
-	<header class="site-header">
-        <a href="./index.html" class="brand">scène</a>
-        <nav class="nav-desktop" aria-label="Main navigation">
-            <a href="#concept">Concept</a>
-            <a href="#cuisine">Cuisine</a>
-            <a href="#rooms">Rooms</a>
-            <a href="#news">News</a>
-            <a href="#faq">FAQ</a>
-            <a href="#contact">Contact</a>
-            <a href="#access">Access</a>
-            <a href="./en/guides/daisen-area-guide.html">Area Guide</a>
+<main id="main">
+<div class="hero">
+  <figure class="hero-photo"><img src="./assets/images/top/plate-fish.webp" srcset="./assets/images/top/plate-fish-s.webp 900w, ./assets/images/top/plate-fish.webp 1536w" sizes="(max-width:899px) 100vw, 54vw" width="1536" height="2048" alt="White fish with crisp skin, in a foamed green sauce with green peas" fetchpriority="high"></figure>
+  <div class="hero-text">
+    <p class="tagline"><span>A quiet night</span> <span>for cuisine.</span></p>
+    <div class="hero-name">
+      <h1>scène<span class="sr-only"> | </span><small>Restaurant &amp; Stay</small></h1>
+      <p>In the forest of Daisen, Tottori<br>A French restaurant with rooms</p>
+      <div class="hero-cta"><a class="btn-stone" href="https://www.tablecheck.com/en/scene-sanin" target="_blank" rel="noopener">Reserve dining</a><a class="btn-line" href="https://airhost128803.airhost.co/en" target="_blank" rel="noopener">Room availability</a></div>
+    </div>
+  </div>
+</div>
 
-            <div class="lang-switch">
-                <a href="./index.html">JP</a>
-                <a href="./index.en.html" aria-current="page" class="lang-active">EN</a>
-                <a href="./zh/">中文</a>
-            </div>
-        </nav>
-        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
-            <span></span><span></span><span></span>
-        </button>
-    </header>
-    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
-        <a href="#concept" onclick="toggleMenu()">Concept</a>
-        <a href="#cuisine" onclick="toggleMenu()">Cuisine</a>
-        <a href="#rooms" onclick="toggleMenu()">Rooms</a>
-        <a href="#news" onclick="toggleMenu()">News</a>
-        <a href="#faq" onclick="toggleMenu()">FAQ</a>
-        <a href="#contact" onclick="toggleMenu()">Contact</a>
-        <a href="#access" onclick="toggleMenu()">Access</a>
-        <a href="./en/guides/daisen-area-guide.html">Area Guide</a>
+<section id="cuisine" class="cuisine">
+  <div class="cui-head">
+    <h2>The blessings of San’in<br>through French techniques</h2>
+    <div class="lead">
+      <p>Ingredients nurtured by the sea, mountains, and villages of San’in, refined through French technique. The chef personally visits local producers, selecting only ingredients born from trusted relationships.</p>
+      <p>From amuse-bouche to dessert, each plate reveals a different expression of this land.</p>
+    </div>
+  </div>
 
-        <div class="mobile-lang-switch">
-            <a href="./index.html">JP</a>
-            <a href="./index.en.html" aria-current="page" class="lang-active">EN</a>
-                <a href="./zh/">中文</a>
+  <div class="r1">
+    <figure class="f-flower"><img src="./assets/images/top/amuse-flower.webp" srcset="./assets/images/top/amuse-flower-s.webp 800w, ./assets/images/top/amuse-flower.webp 1300w" sizes="(max-width:899px) 88vw, 40vw" width="1300" height="1733" alt="Amuse-bouche on a bed of herbs and edible flowers" loading="lazy" decoding="async"><figcaption>Amuse-bouche with edible flowers</figcaption></figure>
+    <div class="r1-side">
+      <figure class="f-aji"><img src="./assets/images/top/amuse-aji.webp" srcset="./assets/images/top/amuse-aji-s.webp 600w, ./assets/images/top/amuse-aji.webp 1000w" sizes="(max-width:899px) 56vw, 24vw" width="1000" height="1333" alt="Small toasts topped with fish tartare, on a bed of wheat grains" loading="lazy" decoding="async"></figure>
+      <div class="note">
+        <h3>Sourced directly from producers</h3>
+        <p>Ingredients come directly from local producers, and vegetables and herbs are used right after harvest, so the dishes change daily with the fields.</p>
+        <p><a href="./en/guides/sanin-ingredients-story.html">Read about San’in ingredients</a></p>
+      </div>
+    </div>
+  </div>
+
+  <figure class="f-soup"><img src="./assets/images/top/plate-soup.webp" srcset="./assets/images/top/plate-soup-s.webp 800w, ./assets/images/top/plate-soup.webp 1536w" sizes="(max-width:899px) 100vw, 66vw" width="1536" height="2048" alt="A foamed soup with green asparagus in a white bowl" loading="lazy" decoding="async"></figure>
+
+  <div class="r2">
+    <div class="note">
+      <h3>A touch of wood fire</h3>
+      <p>The course includes dishes grilled over a wood fire, such as whelk and venison, layering in the aroma of the fire.</p>
+    </div>
+    <figure class="f-deer"><img src="./assets/images/top/plate-deer.webp" srcset="./assets/images/top/plate-deer-s.webp 800w, ./assets/images/top/plate-deer.webp 1536w" sizes="(max-width:899px) 100vw, 50vw" width="1536" height="2048" alt="Wood-fired aged venison with a red sauce and roasted root vegetables" loading="lazy" decoding="async"><figcaption>Wood-fired aged venison</figcaption></figure>
+  </div>
+
+  <div class="r3">
+    <figure class="f-pasta"><img src="./assets/images/top/plate-pasta.webp" srcset="./assets/images/top/plate-pasta-s.webp 800w, ./assets/images/top/plate-pasta.webp 1536w" sizes="(max-width:899px) 100vw, 46vw" width="1536" height="2048" alt="House-made pasta in a clear broth" loading="lazy" decoding="async"><figcaption>Beef bone broth, house-made Daisen wheat pasta</figcaption></figure>
+    <div class="small-two">
+      <figure><img src="./assets/images/dish-06.webp" width="400" height="400" alt="An Oki Island rock oyster on a bed of seaweed" loading="lazy"><figcaption>Oki Island rock oyster, romaine</figcaption></figure>
+      <figure><img src="./assets/images/dish-01.webp" width="400" height="400" alt="Conger eel layered with herbs, Daisen leaf and celery" loading="lazy"><figcaption>Conger eel, herbs, Daisen leaf, celery</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="r4">
+    <figure class="f-fig"><img src="./assets/images/top/plate-fig.webp" srcset="./assets/images/top/plate-fig-s.webp 900w, ./assets/images/top/plate-fig.webp 2200w" sizes="(max-width:899px) 100vw, 64vw" width="2200" height="1650" alt="Fig leaf blancmange with rum ice cream in a wooden bowl" loading="lazy" decoding="async"><figcaption>Fig leaf blancmange, rum ice cream</figcaption></figure>
+    <figure class="f-berry"><img src="./assets/images/top/plate-strawberry.webp" srcset="./assets/images/top/plate-strawberry-s.webp 800w, ./assets/images/top/plate-strawberry.webp 1200w" sizes="(max-width:899px) 62vw, 28vw" width="1200" height="1600" alt="Thinly sliced strawberries with a white ice cream" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <div class="stone">
+    <picture><source media="(max-width:899px)" srcset="./assets/images/top/stone-tex.webp"><img src="./assets/images/top/stone.webp" srcset="./assets/images/top/stone-s.webp 1000w, ./assets/images/top/stone.webp 1536w" sizes="74vw" width="1536" height="2048" alt="" class="stone-img" loading="lazy" decoding="async"></picture>
+    <div class="stone-in">
+      <h2>Sample menu<small>Autumn 2026</small></h2>
+      <dl class="menu-list"><div class="menu-item"><dt>Hoki Daisen 786m</dt><dd>786 m is the elevation of the restaurant; this dish uses ingredients gathered nearby. A fried-bread-like bite filled with béchamel infused with kuromoji (Japanese spicebush) and sansho leaves.</dd></div><div class="menu-item"><dt>Daisen Komugi</dt><dd>House-made sourdough baked only with flour, salt, water and a Daisen wheat starter, served as warm French toast with a tartare of horse mackerel and herbs.</dd></div><div class="menu-item"><dt>Sakata Farm</dt><dd>Vegetables and herbs harvested at Sakata Farm in Daisen Town. The ingredients change daily, and the dish has no fixed form.</dd></div><div class="menu-item"><dt>Shirobai</dt><dd>Kelp-cured whelk and broccoli grilled over a wood fire, with fermented turnip, a broccoli and shellfish-stock purée, a foamed sauce of shellfish stock and white wine, and charred yuzu zest.</dd></div><div class="menu-item"><dt>Anago</dt><dd>A conger eel fritter in rice flour and a conger eel and leek tsukune, with a consommé of conger eel and shijimi clam stock, toasted nori and celery oil.</dd></div><div class="menu-item"><dt>Jibie</dt><dd>Wild boar from Oku-Daisen Jibie: a meatball of trimmings, with a sauce of rice-bran-pickled beet juice and finely chopped pickled beets.</dd></div><div class="menu-item"><dt>Daisen Okowa</dt><dd>Sticky rice cooked in dried mushroom stock, with matsuba crab and log-grown mushrooms finished with the aroma of the wood fire. Served with matsuba crab soup.</dd></div><div class="menu-item"><dt>Kaki<span class="menu-tag">Dessert</span></dt><dd>Anpo and Kitaro persimmons from Hokuei Town, with sake granita and hazelnut ice cream.</dd></div><div class="menu-item"><dt>Kuromoji<span class="menu-tag">Dessert</span></dt><dd>Kuromoji caramel ice cream and kuromoji riz au lait, with a purée of caramelized Japanese pear.</dd></div></dl>
+    </div>
+    <div class="stone-foot" aria-hidden="true"><img src="./assets/images/top/stone-s.webp" width="1000" height="1333" alt="" loading="lazy"></div>
+  </div>
+  <div class="course">
+    <h2>Courses</h2>
+    <dl>
+      <div><dt>Dinner course</dt><dd class="price">¥16,500<small> (tax incl.)</small></dd><dd>8 dishes, 2 desserts, 3 petits fours, and house-made sourdough</dd></div>
+      <div><dt>Lunch course</dt><dd class="price">¥13,200<small> (tax incl.)</small></dd><dd>7 dishes, 2 desserts, 3 petits fours, and house-made sourdough</dd></div>
+    </dl>
+    <p>Lunch and dinner share essentially the same menu; lunch has one fewer dish.</p>
+    <p>The restaurant offers course meals only. The menu shown is an example; dishes change daily with the season and availability.</p>
+    <p>For overnight guests, dinner must be reserved in advance.</p>
+    <a class="btn-stone" href="https://www.tablecheck.com/en/scene-sanin" target="_blank" rel="noopener">Reserve dining</a>
+    <p class="ig"><a href="https://www.instagram.com/scene_sanin/" target="_blank" rel="noopener">Instagram @scene_sanin</a></p>
+  </div>
+</section>
+
+<section class="chef">
+  <figure><img src="./assets/images/top/hirame.webp" srcset="./assets/images/top/hirame-s.webp 900w, ./assets/images/top/hirame.webp 2200w" sizes="(max-width:899px) 100vw, 60vw" width="2200" height="1650" alt="Chef Hotaka Maeda holding up a large fish in front of a stone wall" loading="lazy" decoding="async"></figure>
+  <div class="chef-text">
+    <p class="chef-quote"><span class="nw">The San’in of that day,</span> <span class="nw">on a single plate</span></p>
+    <h2><small>Chef</small>Hotaka Maeda<span lang="ja">前田 帆貴</span></h2>
+    <p>A chef from Tottori Prefecture. After serving as head chef at a Tokyo bistro, he further honed his skills at a Michelin-starred restaurant, deepening his mastery of French technique and his philosophy toward ingredients. Believing his culinary journey is still unfolding, he continues to pursue the perfect dish through a sincere commitment to the ingredients of his homeland, San’in.</p>
+  </div>
+</section>
+
+<section id="concept" class="concept">
+  <div class="con-text">
+    <h2>Savoring the land of Daisen<br>A journey made <span class="nw">for the meal</span></h2>
+    <p>Nestled in the forest of Daisen, <span class="nw">scène | Restaurant &amp; Stay</span> is a restaurant that expresses the nature of Daisen, the character of the San’in region, and the turning of the seasons, one plate at a time.</p>
+    <p>Vegetables and herbs grown in the fields of Daisen Town, house-made bread leavened with Daisen wheat yeast, and seafood from the Sea of Japan. For our meat dishes, we carefully select the finest from the wild game brought in by hunters at the time. As a rule, we do not use livestock meat such as beef or pork, though we can serve it on request.</p>
+    <p>We do not keep a fixed menu. Instead, the ingredients we encounter at each moment are shaped into a single course through the cook’s sensibility and skill. The course changes with the seasons and with what we find, so each visit brings different dishes and flavors.</p>
+    <p>After the meal, you can also spend the night in the forest of Daisen, lingering in its afterglow.</p>
+    <p>Traveling for the sake of the meal.</p>
+  </div>
+  <figure class="con-room"><img src="./assets/images/concept-dining.webp" width="1050" height="1400" alt="scène’s dining room, with greenery outside the window" loading="lazy"></figure>
+  <div class="name">
+    <figure><img src="./assets/images/top/name-plate.webp" srcset="./assets/images/top/name-plate-s.webp 800w, ./assets/images/top/name-plate.webp 1536w" sizes="(max-width:899px) 100vw, 44vw" width="1536" height="2048" alt="A stone plate engraved with the name scène, and a nasturtium flower" loading="lazy" decoding="async"></figure>
+    <div>
+      <h3>The name “scène”</h3>
+      <p>“scène” means “scene” or “setting” in French. The weather of the day, the temperature, the scent of the air. Ingredients that arrive from the fields and the sea, unique to that day. To express all of these as a “scene on a plate”.</p>
+    </div>
+  </div>
+</section>
+
+<section id="rooms" class="rooms">
+  <div class="rooms-head">
+    <h2>Three rooms steeped in silence</h2>
+    <p>Three guest rooms for savoring the afterglow of dinner and the stillness of Daisen. Free of excess decoration, with a view of the forest framed by the window, and room to breathe.</p>
+  </div>
+  <div class="rooms-row">
+    <article>
+      <img src="./assets/images/room-010.webp" width="1400" height="1051" alt="Room 010, twin beds" loading="lazy">
+      <h3>010<span>A private bath across the hall</span></h3>
+      <p>Step out of the room and directly across the corridor is a bath reserved for guests of Room 010 alone. It is an indoor room with a generous ceramic soaking tub, not an open-air bath, and you can lock the door and have the whole room to yourself, whenever you like during your stay.</p>
+      <p class="spec">Twin + extra bed (up to 3 guests)<br>Shower and toilet (in the room)</p>
+    </article>
+    <article class="port">
+      <img src="./assets/images/room-020.webp" width="901" height="1200" alt="Room 020, double bed" loading="lazy">
+      <h3>020<span>A quiet room for two</span></h3>
+      <p>A simple room with a single double bed. Pared back to the essentials, it is a space simply for resting well.</p>
+      <p class="spec">One double bed (1–2 guests)<br>Shower and toilet (in the room)</p>
+    </article>
+    <article>
+      <img src="./assets/images/room-030.webp" width="1400" height="1051" alt="Room 030, twin beds" loading="lazy">
+      <h3>030<span>A twin room with room to breathe</span></h3>
+      <p>A twin room with an extra bed, accommodating up to three guests. Rest gently while sensing the forest beyond the window.</p>
+      <p class="spec">Twin + extra bed (up to 3 guests)<br>Shower and toilet (no bathtub)</p>
+    </article>
+  </div>
+  <div class="folds">
+    <details>
+      <summary>Breakfast<span>Add-on option, ¥3,300 per person (tax incl.)</span></summary>
+      <div class="fold-in">
+        <img src="./assets/images/breakfast.webp" width="800" height="800" alt="An example breakfast: five small dishes on a wooden tray, steamed vegetables in a bamboo steamer, shijimi clam soup and rice" loading="lazy">
+        <div>
+          <p>Overnight guests can add a Japanese-style breakfast centered on local ingredients.</p>
+          <dl>
+            <dt>Menu</dt><dd>Rice from Tottori, a clear soup of large shijimi clams from Lake Shinji, steamed vegetables grown without pesticides in Daisen Town, and five small dishes of seasonal vegetables and fish from the San’in coast</dd>
+            <dt>How to add</dt><dd>Must be reserved in advance. After booking your stay, please email us the guest name, date of stay and number of guests at least 3 days before your stay.<br><a href="mailto:scene_reservation@npo-yui.com">scene_reservation@npo-yui.com</a></dd>
+            <dt>Not available</dt><dd>Breakfast will not be available for stays from December 29, 2026 to January 10, 2027</dd>
+          </dl>
         </div>
-    </nav>
-
-    <main>
-        <div class="hero hero-split">
-            <div class="hero-text">
-                <div class="hero-content">
-                    <span class="hero-eyebrow">In the forest of Daisen, Tottori<br>A French restaurant with rooms</span>
-                    <h1 class="hero-main">scène<span class="name-tag"><span class="sr-only"> | </span>Restaurant &amp; Stay</span></h1>
-                    <p class="hero-sub">A quiet night for cuisine.</p>
-                </div>
-            </div>
-            <div class="hero-media">
-                <video class="hero-video-bg" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
-                    <source src="./assets/video/hero-cuisine-course.mp4" type="video/mp4">
-                </video>
-                <video class="hero-video" autoplay muted loop playsinline preload="metadata"
-                       poster="./assets/images/hero-poster.webp"
-                       aria-label="scène's course cuisine, from amuse-bouche to dessert">
-                    <source src="./assets/video/hero-cuisine-course.mp4" type="video/mp4">
-                </video>
-                <div class="hero-media-scrim" aria-hidden="true"></div>
-            </div>
+      </div>
+    </details>
+    <details>
+      <summary>Bathrooms and amenities<span>Washbasin, shower room and toilet in every room</span></summary>
+      <div class="fold-in">
+        <div class="pair"><img src="./assets/images/room-010-bath.webp" width="1400" height="1051" alt="The private bath for Room 010 guests, an indoor room with a ceramic tub" loading="lazy"><img src="./assets/images/room-shower.webp" width="825" height="1100" alt="Washbasin, toilet and shower room" loading="lazy"></div>
+        <div>
+          <p>Every room has a washbasin, shower room and toilet. A soaking tub is available only in the private bath for Room 010 guests, an indoor ceramic tub in a room across the hall. The other rooms have a shower only.</p>
+          <dl>
+            <dt>Amenities</dt><dd>Toothbrush, hairbrush, razor, shower cap, shampoo, conditioner, body soap, skincare set (cleansing oil, face wash, toner, moisturizing lotion), beauty set (cotton pads, cotton swabs), towels, pajamas</dd>
+            <dt>In the room</dt><dd>Hair dryer, 48-liter refrigerator, TV, Wi-Fi</dd>
+          </dl>
         </div>
+      </div>
+    </details>
+    <details>
+      <summary>Facilities<span><span class="nw">Check-in 3:00–10:00 PM,</span> <span class="nw">check-out 10:00 AM</span></span></summary>
+      <div class="fold-in">
+        <div class="pair"><img src="./assets/images/facility-restaurant.webp" width="1050" height="1400" alt="The restaurant where dinner and breakfast are served" loading="lazy"><img src="./assets/images/interior-stainedglass.webp" width="1050" height="1399" alt="A stained-glass panel of the moon and Mt. Daisen set into a wooden wall" loading="lazy"></div>
+        <dl>
+          <dt>Restaurant</dt><dd>Dinner and breakfast are served in the restaurant. Both are optional and must be reserved in advance; room-only stays are also available (the dinner course begins at 6:00 PM).</dd>
+          <dt>Lobby</dt><dd>The front room has a sofa where you can relax.</dd>
+          <dt>Coffee</dt><dd>A coffee machine outside the guest rooms is free to use.</dd>
+          <dt>Minibar</dt><dd>The fridge outside the guest rooms is stocked with beer and soft drinks (paid; please leave payment in the box).</dd>
+          <dt>Bath</dt><dd>Ceramic tub for Room 010 guests only (across the hall)</dd>
+          <dt>Wi-Fi</dt><dd>Available throughout the building.</dd>
+          <dt>Parking</dt><dd>Two spaces in front of the building (free). From the second half of December to early March, cars without four-wheel drive usually cannot get in or out.</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+  <a class="btn-line" href="https://airhost128803.airhost.co/en" target="_blank" rel="noopener">Room availability</a>
+</section>
 
-        <section id="concept" class="section-padding">
-            <div class="wrap reveal">
-                <div class="concept-block">
-                    <div class="concept-text">
-                        <h2 class="heading-lg">Savoring the land of Daisen<br>A journey made <span class="nowrap">for the meal</span></h2>
-                        <p class="text-muted-block">
-                            Nestled in the forest of Daisen, <span class="nowrap">scène | Restaurant &amp; Stay</span> is a restaurant that expresses the nature of Daisen, the character of the San'in region, and the turning of the seasons, one plate at a time.<br><br>
-                            Vegetables and herbs grown in the fields of Daisen Town, house-made bread leavened with Daisen wheat yeast, and seafood from the Sea of Japan. For our meat dishes, we carefully select the finest from the wild game brought in by hunters at the time. As a rule, we do not use livestock meat such as beef or pork, though we can serve it on request.<br><br>
-                            We do not keep a fixed menu. Instead, the ingredients we encounter at each moment are shaped into a single course through the cook's sensibility and skill. The course changes with the seasons and with what we find, so each visit brings different dishes and flavors.<br><br>
-                            After the meal, you can also spend the night in the forest of Daisen, lingering in its afterglow.<br><br>
-                            Traveling for the sake of the meal.
-                        </p>
-                        <div class="concept-name-block">
-                            <h3 class="concept-name-title">The Name "scène"</h3>
-                            <p class="concept-name-desc">"scène" means "scene" or "setting" in French. The weather of the day, the temperature, the scent of the air. Ingredients that arrive from the fields and the sea, unique to that day. To express all of these as a "scene on a plate".</p>
-                        </div>
-                    </div>
-                    <div class="concept-visual">
-                        <div class="concept-caption"><span class="vertical-text">A restaurant in the forest of Daisen, Tottori.</span></div>
-                        <img src="./assets/images/concept-dining.webp" class="concept-img" alt="Interior of scène's dining room — greenery through the window and warm pendant light" width="1050" height="1400" loading="lazy">
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="access" class="access">
+  <figure class="acc-photo"><img src="./assets/images/top/exterior-dusk.webp" srcset="./assets/images/top/exterior-dusk-s.webp 900w, ./assets/images/top/exterior-dusk.webp 2080w" sizes="100vw" width="2080" height="1764" alt="scène at dusk, a single-story building with lit windows and the forest behind it" loading="lazy" decoding="async"></figure>
+  <div class="acc-grid">
+    <div class="acc-main">
+      <h2>Access</h2>
+      <p class="addr">115-7 Daisen, Daisen-cho,<br>Saihaku-gun, Tottori 689-3318</p>
+      <dl>
+        <dt>Car</dt><dd>Approx. 20 min from Mizokuchi IC (Yonago Expressway)</dd>
+        <dt>Public transport</dt><dd>Approx. 50 min from JR Yonago Station by Nihon Kotsu bus bound for Daisen-ji<br>5 min walk from the Daisen-ji bus stop</dd>
+        <dt>Parking</dt><dd>2 spaces in front of the building (first-come, free)<br>If full, please ask our staff for nearby free parking options.</dd>
+        <dt>Contact</dt><dd><a href="mailto:scene_reservation@npo-yui.com">scene_reservation@npo-yui.com</a></dd>
+      </dl>
+      <p class="acc-links"><a href="https://www.google.com/maps?cid=9849888382189316459" target="_blank" rel="noopener">Open in Google Maps</a><a href="./en/guides/access-from-tokyo-osaka.html">Getting here from Tokyo, Osaka and abroad</a><a href="./en/guides/daisen-area-guide.html">Daisen area guide</a></p>
+    </div>
+    <div class="winter">
+      <img src="./assets/images/top/exterior-snow.webp" srcset="./assets/images/top/exterior-snow-s.webp 800w, ./assets/images/top/exterior-snow.webp 1600w" sizes="(max-width:899px) 100vw, 40vw" width="1600" height="1201" alt="scène in winter, covered in snow" loading="lazy" decoding="async">
+      <h3>Winter parking <span class="sub">Second half of December to early March</span></h3>
+      <p>Because of snow, cars without four-wheel drive usually cannot get in or out of the spaces in front of the building or the nearby free parking. If your car cannot climb the slope of the temple approach, we can only direct you to paid parking.</p>
+      <p>Mt. Daisen receives heavy snowfall. Please use snow tires or bring tire chains.</p>
+    </div>
+  </div>
+  <div class="map"><iframe src="https://www.google.com/maps?cid=9849888382189316459&amp;hl=en&amp;z=16&amp;output=embed"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="scène location - Daisen, Tottori">
+                        </iframe></div>
+</section>
 
-        <section id="cuisine" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">Cuisine</span>
-                <h2 class="heading-lg">The blessings of San'in<br>through French techniques</h2>
-                <p class="cuisine-note" style="margin-bottom: 48px;">* The menu shown is an example. Dishes change daily based on seasonal availability.</p>
-
-                <div class="cuisine-intro">
-                    <p class="text-muted-block">
-                        Ingredients nurtured by the sea, mountains, and villages of San'in, refined through French technique. The chef personally visits local producers, selecting only ingredients born from trusted relationships.
-                    </p>
-                    <p class="text-muted-block" style="margin-top: 16px;">
-                        From amuse-bouche to dessert, each plate reveals a different expression of this land.
-                    </p>
-                </div>
-
-                <div class="cuisine-points">
-                    <div class="cuisine-point">
-                        <h3 class="cuisine-point-title">A touch of wood fire</h3>
-                        <p>The course includes dishes grilled over a wood fire, such as whelk and venison, layering in the aroma of the fire.</p>
-                    </div>
-                    <div class="cuisine-point">
-                        <h3 class="cuisine-point-title">Sourced directly from producers</h3>
-                        <p>Ingredients come directly from local producers, and vegetables and herbs are used right after harvest, so the dishes change daily with the fields.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="wrap cuisine-below reveal">
-                <div class="cuisine-gallery">
-                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-amuse-flower.webp" alt="Amuse-bouche garnished with edible flowers" width="750" height="1000" loading="lazy">
-                        <figcaption>Amuse-bouche with Edible Flowers</figcaption>
-                    </figure>
-                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-06.webp" alt="Oki Island Rock Oysters / Romaine Lettuce" width="400" height="400" loading="lazy">
-                        <figcaption>Oki Island Rock Oysters / Romaine</figcaption>
-                    </figure>
-                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-01.webp" alt="Conger eel / Herbs / Daisen Leaf / Celery" width="400" height="400" loading="lazy">
-                        <figcaption>Conger Eel / Herbs / Daisen Leaf / Celery</figcaption>
-                    </figure>
-                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-pasta.webp" alt="House-made Daisen-wheat pasta in beef bone broth" width="750" height="1000" loading="lazy">
-                        <figcaption>Beef Bone Broth / House-made Daisen Wheat Pasta</figcaption>
-                    </figure>
-                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-beef.webp" alt="Wood-fired aged venison" width="750" height="1000" loading="lazy">
-                        <figcaption>Wood-fired Aged Venison</figcaption>
-                    </figure>                    <figure class="gallery-item">
-                        <img src="./assets/images/dish-04.webp" alt="Fig Leaf Blancmange / Rum Ice Cream" width="400" height="400" loading="lazy">
-                        <figcaption>Fig Leaf Blancmange / Rum Ice Cream</figcaption>
-                    </figure>
-                </div>
-                <a href="https://www.instagram.com/scene_sanin/" target="_blank" rel="noopener" class="cuisine-ig-link">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                    @scene_sanin
-                </a>
-                <p class="cuisine-note cuisine-note-end">*Restaurant offers course meals only.</p>
-            </div>
-
-            <div class="wrap reveal">
-                <div class="course-menu">
-                <div class="course-block">
-                    <h3 class="course-heading">Courses</h3>
-                    <dl class="course-list">
-                        <div class="course-row">
-                            <dt>Lunch Course</dt><dd class="course-leader" aria-hidden="true"></dd><dd class="course-price">¥13,200<small>(tax incl.)</small></dd>
-                            <dd class="course-detail">7 dishes, 2 desserts, 3 petits fours, and house-made sourdough</dd>
-                        </div>
-                        <div class="course-row">
-                            <dt>Dinner Course</dt><dd class="course-leader" aria-hidden="true"></dd><dd class="course-price">¥16,500<small>(tax incl.)</small></dd>
-                            <dd class="course-detail">8 dishes, 2 desserts, 3 petits fours, and house-made sourdough</dd>
-                        </div>
-                    </dl>
-                    <p class="course-note">Lunch and dinner share essentially the same menu; lunch has one fewer dish.</p>
-                    <p class="course-reserve">For hotel guests, dinner must be reserved in advance.</p>
-                </div>
-
-                <div class="menu-block">
-                    <h3 class="menu-heading">Sample Menu</h3>
-                    <p class="menu-season">Autumn 2026</p>
-                    <dl class="menu-list">
-                        <div class="menu-item"><dt>Hoki Daisen 786m</dt><dd>786 m is the elevation of the restaurant; this dish uses ingredients gathered nearby. A fried-bread-like bite filled with béchamel infused with kuromoji (Japanese spicebush) and sansho leaves.</dd></div>
-                        <div class="menu-item"><dt>Daisen Komugi</dt><dd>House-made sourdough baked only with flour, salt, water and a Daisen wheat starter, served as warm French toast with a tartare of horse mackerel and herbs.</dd></div>
-                        <div class="menu-item"><dt>Sakata Farm</dt><dd>Vegetables and herbs harvested at Sakata Farm in Daisen Town. The ingredients change daily, and the dish has no fixed form.</dd></div>
-                        <div class="menu-item"><dt>Shirobai</dt><dd>Kelp-cured whelk and broccoli grilled over a wood fire, with fermented turnip, a broccoli and shellfish-stock purée, a foamed sauce of shellfish stock and white wine, and charred yuzu zest.</dd></div>
-                        <div class="menu-item"><dt>Anago</dt><dd>A conger eel fritter in rice flour and a conger eel and leek tsukune, with a consommé of conger eel and shijimi clam stock, toasted nori and celery oil.</dd></div>
-                        <div class="menu-item"><dt>Jibie</dt><dd>Wild boar from Oku-Daisen Jibie: a meatball of trimmings, with a sauce of rice-bran-pickled beet juice and finely chopped pickled beets.</dd></div>
-                        <div class="menu-item"><dt>Daisen Okowa</dt><dd>Sticky rice cooked in dried mushroom stock, with matsuba crab and log-grown mushrooms finished with the aroma of the wood fire. Served with matsuba crab soup.</dd></div>
-                        <div class="menu-item"><dt>Kaki<span class="menu-tag">Dessert</span></dt><dd>Anpo and Kitaro persimmons from Hokuei Town, with sake granita and hazelnut ice cream.</dd></div>
-                        <div class="menu-item"><dt>Kuromoji<span class="menu-tag">Dessert</span></dt><dd>Kuromoji caramel ice cream and kuromoji riz au lait, with a purée of caramelized Japanese pear.</dd></div>
-                    </dl>
-                    <p class="menu-note">Dishes change daily with the season and availability.</p>
-                </div>
-                </div>
-            </div>
-
-            <div class="wrap reveal">
-                <div class="chef-block">
-                    <span class="chef-label">Chef</span>
-                    <h3 class="chef-name">Hotaka Maeda<span class="chef-name-en">前田 帆貴</span></h3>
-                    <p class="chef-bio">A chef from Tottori Prefecture. After serving as head chef at a Tokyo bistro, he further honed his skills at a Michelin-starred restaurant, deepening his mastery of French technique and his philosophy toward ingredients. Believing his culinary journey is still unfolding, he continues to pursue the perfect dish through a sincere commitment to the ingredients of his homeland, San'in.</p>
-                    <p class="chef-quote">"The San'in of that day, on a single plate"</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="rooms" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">Guest Rooms</span>
-                <h2 class="heading-lg">Three rooms<br>steeped in silence</h2>
-                <p class="text-muted-block" style="max-width: 640px;">
-                    Three guest rooms for savoring the afterglow of dinner and the stillness of Daisen.
-                    Free of excess decoration — a view of the forest framed by the window, and room to breathe.
-                </p>
-            </div>
-
-            <div class="wrap reveal">
-                <div class="rooms-list">
-
-                    <article class="room-card">
-                        <div class="room-card-media duo">
-                            <figure class="room-photo">
-                                <img src="./assets/images/room-010.webp" alt="Room 010, twin beds" width="1400" height="1051" loading="lazy">
-                                <figcaption>Guest room (twin)</figcaption>
-                            </figure>
-                            <figure class="room-photo">
-                                <img src="./assets/images/room-010-bath.webp" alt="The private bath for Room 010 guests: an indoor ceramic tub in a room across the hall" width="1400" height="1051" loading="lazy">
-                                <figcaption>Private bath, across the hall</figcaption>
-                            </figure>
-                        </div>
-                        <div class="room-card-body">
-                            <span class="room-eyebrow">Room 010</span>
-                            <h3 class="room-name">A private bath<br>across the hall</h3>
-                            <p class="text-muted-block">Step out of the room and directly across the corridor is a bath reserved for guests of Room 010 alone. It is an indoor room with a generous ceramic soaking tub — not an open-air bath — and you can lock the door and have the whole room to yourself, whenever you like during your stay.</p>
-                            <ul class="room-spec">
-                                <li><span class="spec-label">Beds</span><span>Twin + extra bed (up to 3 guests)</span></li>
-                                <li><span class="spec-label">Bath</span><span>Ceramic soaking tub for Room 010 guests only (indoor, across the hall from the room)</span></li>
-                                <li><span class="spec-label">Facilities</span><span>Shower · toilet (in the room)</span></li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="room-card reverse">
-                        <div class="room-card-media">
-                            <figure class="room-photo">
-                                <img src="./assets/images/room-020.webp" alt="Room 020, double bed" width="901" height="1200" loading="lazy">
-                            </figure>
-                        </div>
-                        <div class="room-card-body">
-                            <span class="room-eyebrow">Room 020</span>
-                            <h3 class="room-name">A quiet room<br>for two</h3>
-                            <p class="text-muted-block">A simple room with a single double bed. Pared back to the essentials — a space simply for resting well.</p>
-                            <ul class="room-spec">
-                                <li><span class="spec-label">Bed</span><span>Double bed × 1 (1–2 guests)</span></li>
-                                <li><span class="spec-label">Facilities</span><span>Shower · toilet (in-room)</span></li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="room-card">
-                        <div class="room-card-media">
-                            <figure class="room-photo">
-                                <img src="./assets/images/room-030.webp" alt="Room 030, twin beds" width="1400" height="1051" loading="lazy">
-                            </figure>
-                        </div>
-                        <div class="room-card-body">
-                            <span class="room-eyebrow">Room 030</span>
-                            <h3 class="room-name">A twin room<br>with room to breathe</h3>
-                            <p class="text-muted-block">A twin room with an extra bed, accommodating up to three guests. Rest gently while sensing the forest beyond the window.</p>
-                            <ul class="room-spec">
-                                <li><span class="spec-label">Beds</span><span>Twin + extra bed (up to 3 guests)</span></li>
-                                <li><span class="spec-label">Facilities</span><span>Shower · toilet (no bathtub)</span></li>
-                            </ul>
-                        </div>
-                    </article>
-
-                </div>
-
-                <div class="rooms-common rooms-common--duo">
-                    <div class="rooms-common-media">
-                        <figure class="room-photo room-photo--shower">
-                            <img src="./assets/images/room-shower.webp" alt="Washbasin, toilet and shower room, common to all rooms" width="825" height="1100" loading="lazy">
-                            <figcaption>Washbasin & toilet</figcaption>
-                        </figure>
-                        <figure class="room-photo room-photo--shower">
-                            <img src="./assets/images/amenities.webp" alt="Towels, pajamas and toothbrushes set out at the washbasin" width="1050" height="1399" loading="lazy">
-                            <figcaption>Amenities</figcaption>
-                        </figure>
-                    </div>
-                    <div class="rooms-common-body">
-                        <h3 class="room-name">Bathrooms and Amenities in Every Room</h3>
-                        <p class="text-muted-block">Every room has a washbasin, shower room and toilet. A soaking tub is available only in the private bath for Room 010 guests — an indoor ceramic tub in a room across the hall. The other rooms have a shower only.</p>
-                        <ul class="room-spec">
-                            <li><span class="spec-label">Bathroom</span><span>Washbasin, shower room and toilet (in every room)</span></li>
-                            <li><span class="spec-label">Amenities</span><span><span class="phrase">Toothbrush, hairbrush, razor, shower cap</span><br><span class="phrase">Shampoo, conditioner, body soap</span><br><span class="phrase">Skincare set (cleansing oil, face wash, toner, moisturizing lotion)</span><br><span class="phrase">Beauty set (cotton pads, cotton swabs)</span><br><span class="phrase">Towels, pajamas</span></span></li>
-                            <li><span class="spec-label">In-room</span><span>Hair dryer, 48-liter refrigerator, TV, Wi-Fi</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="breakfast-stay">
-                    <figure class="breakfast-photo">
-                        <img src="./assets/images/breakfast.webp" alt="An example breakfast: five small dishes on a wooden tray, steamed vegetables in a bamboo steamer, shijimi clam soup and rice" width="800" height="800" loading="lazy">
-                        <figcaption>Breakfast (example)</figcaption>
-                    </figure>
-                    <div class="breakfast-stay-body">
-                        <h3 class="room-name">Breakfast for Hotel Guests (Add-on Option)</h3>
-                        <p class="text-muted-block">Hotel guests can add a Japanese-style breakfast centered on local ingredients as an add-on option.</p>
-                        <ul class="room-spec">
-                            <li><span class="spec-label">Menu</span><span>Rice from Tottori, a clear soup of large shijimi clams from Lake Shinji, steamed vegetables grown without pesticides in Daisen Town, and five small dishes of seasonal vegetables and fish from the San'in coast</span></li>
-                            <li><span class="spec-label">Price</span><span>¥3,300 per person (tax incl.)</span></li>
-                            <li><span class="spec-label">How to add</span><span>Must be reserved in advance.<br>After booking your stay, please email us the guest name, date of stay and number of guests at least 3 days before your stay.<br><span class="phrase"><a href="mailto:scene_reservation@npo-yui.com">scene_reservation@npo-yui.com</a></span></span></li>
-                            <li><span class="spec-label">Not available</span><span>Breakfast will not be available for stays from December 29, 2026 to January 10, 2027</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="facilities">
-                    <h3 class="room-name">Facilities</h3>
-                    <div class="facilities-media">
-                        <figure class="room-photo">
-                            <img src="./assets/images/exterior-day.webp" alt="The exterior of scène by day, a single-story building surrounded by forest" width="1600" height="1201" loading="lazy">
-                            <figcaption>Exterior</figcaption>
-                        </figure>
-                        <figure class="room-photo">
-                            <img src="./assets/images/facility-restaurant.webp" alt="The restaurant where dinner and breakfast are served" width="1050" height="1400" loading="lazy">
-                            <figcaption>Restaurant</figcaption>
-                        </figure>
-                        <figure class="room-photo">
-                            <img src="./assets/images/interior-stainedglass.webp" alt="A stained-glass panel of the moon and Mt. Daisen set into a wooden wall" width="1050" height="1399" loading="lazy">
-                            <figcaption>Interior</figcaption>
-                        </figure>
-                    </div>
-                    <ul class="room-spec">
-                        <li><span class="spec-label">Restaurant</span><span>Dinner and breakfast are served in the restaurant. Both are optional and must be reserved in advance; room-only stays are also available (the dinner course begins at 6:00 PM).</span></li>
-                        <li><span class="spec-label">Lobby</span><span>The front room has a sofa where you can relax.</span></li>
-                        <li><span class="spec-label">Coffee</span><span>A coffee machine outside the guest rooms is free to use.</span></li>
-                        <li><span class="spec-label">Minibar</span><span>The fridge outside the guest rooms is stocked with beer and soft drinks (paid; please leave payment in the box).</span></li>
-                        <li><span class="spec-label">Bath</span><span>Ceramic tub for Room 010 guests only (across the hall)</span></li>
-                        <li><span class="spec-label">Wi-Fi</span><span>Available throughout the building.</span></li>
-                        <li><span class="spec-label">Parking</span><span>Two spaces in front of the building (free). From the second half of December to early March, cars without four-wheel drive usually cannot get in or out.</span></li>
-                        <li><span class="spec-label">Hours</span><span>Check-in 3:00–10:00 PM / Check-out 10:00 AM</span></li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="news" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">News</span>
-                <div id="newsList">
-                    <button type="button" class="list-row"
+<section id="news" class="plain news"><h2>News</h2><div id="newsList"><button type="button" class="list-row"
                         data-title="Daisen Ski Area 2026-27: Opening Date and Lift Tickets"
                         data-date="2026.12.26"
                         data-content="The ski area on Mt. Daisen has a new name this season: Daisen Mountain Resort (formerly Daisen White Resort).<br><br>Opening is planned for Monday, December 28, at 9:00 AM, and an adult 1-day lift ticket is ¥6,300. The 5-day ticket bundle (¥23,000) is on sale until December 31.<br><br>Read the full details in <a href='en/guides/daisen-ski-2026-2027.html'>our guide</a>.">
                         <span class="list-date">2026.12.26</span>
                         <span class="list-title">Daisen Ski Area 2026-27: Opening Date and Lift Tickets</span>
-                        <span class="list-arrow" aria-hidden="true">→</span>
                     </button>
 
                     <button type="button" class="list-row"
@@ -581,7 +454,6 @@
                         data-content="scène is currently looking for staff to work with us.<br><br>[Qualifications]<br>Age and experience are not required, but we are looking for those who can handle general cooking and polite customer service.<br>*We ask for a 3-day (20 hours) trial period before hiring.<br><br>Details will be explained via email. Please feel free to contact us if you are interested.">
                         <span class="list-date">2025.12.21</span>
                         <span class="list-title">Staff Recruitment</span>
-                        <span class="list-arrow" aria-hidden="true">→</span>
                     </button>
 
                     <button type="button" class="list-row"
@@ -590,53 +462,19 @@
                         data-content="We have renewed the official website of scène.<br>We will continue to improve the site content so that you can feel the worldview of scène more deeply.<br>We plan to send out the latest information from the foot of Mt. Daisen, such as seasonal menus.">
                         <span class="list-date">2025.12.21</span>
                         <span class="list-title">Official Website Release</span>
-                        <span class="list-arrow" aria-hidden="true">→</span>
                     </button>
 
                     <button type="button" class="list-row"
                         data-title="scène Grand Opening"
                         data-date="2024.10.10"
-                        data-content="We are pleased to announce the opening of scène on the Daisen Sando.<br>Alongside the restaurant, we have guest rooms where you can savor the afterglow of the meal in a quiet forest.<br><br>scène means scene, sight, or stage.<br>Capturing the history of San'in—past and future—as a single story, we express the San'in of the day guests visit as a single scene on a plate.<br><br>Our staff will do their utmost so that you can feel the rich ingredients of Tottori and Shimane and the sensibilities of that moment.<br>We look forward to your visit.">
+                        data-content="We are pleased to announce the opening of scène on the Daisen Sando.<br>Alongside the restaurant, we have guest rooms where you can savor the afterglow of the meal in a quiet forest.<br><br>scène means scene, sight, or stage.<br>Capturing the history of San’in—past and future—as a single story, we express the San’in of the day guests visit as a single scene on a plate.<br><br>Our staff will do their utmost so that you can feel the rich ingredients of Tottori and Shimane and the sensibilities of that moment.<br>We look forward to your visit.">
                         <span class="list-date">2024.10.10</span>
                         <span class="list-title">scène Grand Opening</span>
-                        <span class="list-arrow" aria-hidden="true">→</span>
-                    </button>
-                </div>
-            </div>
-        </section>
-
-        <section id="faq" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">FAQ</span>
-                <div class="faq-wrap">
-                    <p class="faq-intro">We cherish being a place where adults can spend time quietly.</p>
-
-                    <details><summary><span class="faq-q">Are children welcome at scène?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">scène's multi-course French dining experience is designed for guests aged 9 and above. If you are traveling with younger children, please contact us in advance to discuss options.</div></details>
-                    <details><summary><span class="faq-q">What kind of food is served?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">Chef Hotaka Maeda crafts French tasting-course menus inspired by the landscapes of San'in — wild rock oysters from the Oki Islands, freshwater clams from Lake Shinji, artisan cheese from Kisuki Dairy, and herbs and vegetables harvested each morning from our kitchen garden. Every plate is a portrait of that day's San'in.</div></details>
-                    <details><summary><span class="faq-q">Can you accommodate food allergies?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">Please inform us of any allergies or dietary restrictions when making your reservation. We will do our best to accommodate within the limits of our kitchen. Depending on the nature and severity of the allergy, we may not be able to guarantee full accommodation.</div></details>
-                    <details><summary><span class="faq-q">What are your check-in hours?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">Check-in is available from 3:00 PM to 10:00 PM. Guests on a dinner plan are asked to check in by 6:00 PM, as the dinner course begins at 6:00 PM. Room-only guests who expect to arrive after 10:00 PM should contact us in advance — with prior notice we will do our best to accommodate you. Without prior notice, we may not be able to receive you after 10:00 PM.</div></details>
-                    <details><summary><span class="faq-q">What time is check-out?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">Check-out is at 10:00 AM.</div></details>
-                    <details><summary><span class="faq-q">Can I add dinner or breakfast?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">Dinner and breakfast are both optional and must be reserved in advance. Breakfast is ¥3,300 per person (tax included). Breakfast will not be available for stays from December 29, 2026 to January 10, 2027. Both are served in the restaurant. Room-only stays are also available.</div></details>
-                    <details><summary><span class="faq-q">What is your cancellation policy?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">Cancellation terms follow the platform you booked through — TableCheck for dinner reservations, and our official booking system or other platforms for overnight stays. Please review the specific policy at the time of booking.</div></details>
-                    <details><summary><span class="faq-q">Is there parking available?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">We have two free parking spaces directly in front of the restaurant. From the second half of December to early March, snow means that cars without four-wheel drive usually cannot get in or out of these spaces or the nearby free parking. If your car cannot climb the slope of the temple approach, we can only direct you to paid parking.</div></details>
-                    <details><summary><span class="faq-q">How do I get to scène from Yonago Station or Yonago Kitaro Airport?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">From JR Yonago Station, take the Nihon Kotsu Bus bound for Daisen-ji (approx. 50 min) and alight at the Daisen-ji stop, then walk about 5 minutes. By car, exit at Mizokuchi IC on the Yonago Expressway and drive approximately 20 minutes toward Mt. Daisen. See our <a href="/en/guides/access-from-tokyo-osaka.html" style="color:#c8b88a;">access guide</a> for details.</div></details>
-                    <details><summary><span class="faq-q">Can I visit for dinner without staying overnight?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">Absolutely. Dinner-only reservations are very welcome. Book your table through TableCheck.</div></details>
-                    <details><summary><span class="faq-q">What are road conditions like in winter? Is snow a concern?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">Mt. Daisen receives heavy snowfall and the road can be icy from November through March. We strongly recommend snow tires or tire chains if driving. Bus services continue but may experience delays due to weather conditions. Please plan extra travel time and check road conditions before setting out.</div></details>
-                    <details><summary><span class="faq-q">What are some sightseeing highlights near scène?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">scène sits along the ancient Daisen pilgrim path, putting Daisen-ji Temple and the inner shrine of Ooyama Jinja within easy walking distance. Kaike Onsen hot springs are about 30 minutes away by car, and the Mizuki Shigeru Road in Sakaiminato (home of Kitaro) is about 1 hour away. See our <a href="/en/guides/daisen-area-guide.html" style="color:#c8b88a;">Daisen area guide</a>.</div></details>
-                    <details><summary><span class="faq-q">What amenities are available in the guest rooms?</span><span class="faq-toggle" aria-hidden="true">+</span></summary><div class="faq-a">All three rooms have a washbasin, shower room and toilet, Wi-Fi, a 48-liter refrigerator, a TV and a hair dryer. Amenities include a toothbrush, shampoo, conditioner and body soap, a skincare set (cleansing oil, face wash, toner and moisturizing lotion), a hairbrush, a razor, a beauty set (cotton pads and cotton swabs), a shower cap, towels and pajamas. A coffee machine and a minibar (beer and soft drinks, paid) are located outside the guest rooms.</div></details>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">Contact</span>
-                <div class="contact-wrap">
-                    <p class="contact-intro">
-                        For inquiries other than reservations,<br>please use this form.
-                    </p>
-
-                    <form
+                    </button></div></section>
+<section id="faq" class="plain faq"><h2>FAQ</h2><div><details><summary><span class="faq-q">Are children welcome at scène?</span></summary><div class="faq-a">scène’s multi-course French dining experience is designed for guests aged 9 and above. If you are traveling with younger children, please contact us in advance to discuss options.</div></details><details><summary><span class="faq-q">What kind of food is served?</span></summary><div class="faq-a">Chef Hotaka Maeda crafts French tasting-course menus inspired by the landscapes of San’in — wild rock oysters from the Oki Islands, freshwater clams from Lake Shinji, artisan cheese from Kisuki Dairy, and herbs and vegetables harvested each morning from our kitchen garden. Every plate is a portrait of that day’s San’in.</div></details><details><summary><span class="faq-q">Can you accommodate food allergies?</span></summary><div class="faq-a">Please inform us of any allergies or dietary restrictions when making your reservation. We will do our best to accommodate within the limits of our kitchen. Depending on the nature and severity of the allergy, we may not be able to guarantee full accommodation.</div></details><details><summary><span class="faq-q">What are your check-in hours?</span></summary><div class="faq-a">Check-in is available from 3:00 PM to 10:00 PM. Guests on a dinner plan are asked to check in by 6:00 PM, as the dinner course begins at 6:00 PM. Room-only guests who expect to arrive after 10:00 PM should contact us in advance — with prior notice we will do our best to accommodate you. Without prior notice, we may not be able to receive you after 10:00 PM.</div></details><details><summary><span class="faq-q">What time is check-out?</span></summary><div class="faq-a">Check-out is at 10:00 AM.</div></details><details><summary><span class="faq-q">Can I add dinner or breakfast?</span></summary><div class="faq-a">Dinner and breakfast are both optional and must be reserved in advance. Breakfast is ¥3,300 per person (tax included). Breakfast will not be available for stays from December 29, 2026 to January 10, 2027. Both are served in the restaurant. Room-only stays are also available.</div></details><details><summary><span class="faq-q">What is your cancellation policy?</span></summary><div class="faq-a">Cancellation terms follow the platform you booked through — TableCheck for dinner reservations, and our official booking system or other platforms for overnight stays. Please review the specific policy at the time of booking.</div></details><details><summary><span class="faq-q">Is there parking available?</span></summary><div class="faq-a">We have two free parking spaces directly in front of the restaurant. From the second half of December to early March, snow means that cars without four-wheel drive usually cannot get in or out of these spaces or the nearby free parking. If your car cannot climb the slope of the temple approach, we can only direct you to paid parking.</div></details><details><summary><span class="faq-q">How do I get to scène from Yonago Station or Yonago Kitaro Airport?</span></summary><div class="faq-a">From JR Yonago Station, take the Nihon Kotsu Bus bound for Daisen-ji (approx. 50 min) and alight at the Daisen-ji stop, then walk about 5 minutes. By car, exit at Mizokuchi IC on the Yonago Expressway and drive approximately 20 minutes toward Mt. Daisen. See our <a href="./en/guides/access-from-tokyo-osaka.html">access guide</a> for details.</div></details><details><summary><span class="faq-q">Can I visit for dinner without staying overnight?</span></summary><div class="faq-a">Absolutely. Dinner-only reservations are very welcome. Book your table through TableCheck.</div></details><details><summary><span class="faq-q">What are road conditions like in winter? Is snow a concern?</span></summary><div class="faq-a">Mt. Daisen receives heavy snowfall and the road can be icy from November through March. We strongly recommend snow tires or tire chains if driving. Bus services continue but may experience delays due to weather conditions. Please plan extra travel time and check road conditions before setting out.</div></details><details><summary><span class="faq-q">What are some sightseeing highlights near scène?</span></summary><div class="faq-a">scène sits along the ancient Daisen pilgrim path, putting Daisen-ji Temple and the inner shrine of Ooyama Jinja within easy walking distance. Kaike Onsen hot springs are about 30 minutes away by car, and the Mizuki Shigeru Road in Sakaiminato (home of Kitaro) is about 1 hour away. See our <a href="./en/guides/daisen-area-guide.html">Daisen area guide</a>.</div></details><details><summary><span class="faq-q">What amenities are available in the guest rooms?</span></summary><div class="faq-a">All three rooms have a washbasin, shower room and toilet, Wi-Fi, a 48-liter refrigerator, a TV and a hair dryer. Amenities include a toothbrush, shampoo, conditioner and body soap, a skincare set (cleansing oil, face wash, toner and moisturizing lotion), a hairbrush, a razor, a beauty set (cotton pads and cotton swabs), a shower cap, towels and pajamas. A coffee machine and a minibar (beer and soft drinks, paid) are located outside the guest rooms.</div></details></div></section>
+<section id="contact" class="plain contact"><h2>Contact</h2><div>
+  <p class="contact-intro">For inquiries other than reservations, please use this form.</p>
+  <form
                         action="https://script.google.com/macros/s/AKfycbwxBMcrF8WqforUQpMKiCgtCyzH1T1CFDmhw1XUyOj-xD2nZg600c5z8auWpPnGT-Pp/exec"
                         method="POST"
                         target="hidden_iframe"
@@ -688,91 +526,19 @@
                         Thank you for your inquiry.<br>We will contact you after confirming the content.<br>
                         <span class="form-note">*We usually reply within 2-3 days.</span>
                     </div>
-                </div>
-            </div>
-        </section>
+</div></section>
+<script>var submitted = false;</script>
+<iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted) {document.querySelector('form').style.display='none'; document.getElementById('formMessage').style.display='block';}"></iframe>
+</main>
 
-        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted) {document.querySelector('form').style.display='none'; document.getElementById('formMessage').style.display='block';}"></iframe>
-        <script>var submitted = false;</script>
-
-        <section id="access" class="section-padding">
-            <div class="wrap reveal">
-                <span class="section-num">Access</span>
-
-                <div class="access-gallery">
-                    <figure class="access-photo">
-                        <img src="./assets/images/main.webp" alt="scène exterior at night, windows glowing under a starry sky" width="2400" height="1792" loading="lazy">
-                    </figure>
-                </div>
-
-                <div class="access-layout-grid">
-
-                    <div class="access-info">
-                        <h2 class="access-title">scène<span class="name-tag"><span class="sr-only"> | </span>Restaurant &amp; Stay</span></h2>
-                        <div class="access-details">
-                            <p>115-7 Daisen, Daisen-cho, Saihaku-gun, Tottori 689-3318</p>
-                            <p class="access-direction">Car<br>Approx. 20 min from Mizokuchi IC (Yonago Expressway)</p>
-                            <p class="access-direction">Parking<br>2 spaces available in front of the building (first-come, free)<br>If full, please ask our staff for nearby free parking options.</p>
-                            <p class="access-direction">Winter parking (second half of December to early March)<br>Because of snow, cars without four-wheel drive usually cannot get in or out of the spaces in front of the building or the nearby free parking. If your car cannot climb the slope of the temple approach, we can only direct you to paid parking.</p>
-                            <p class="access-direction">Public Transport<br>Approx. 50 min from JR Yonago Station by bus<br>5 min walk from "Daisen-ji" bus stop</p>
-                            <p class="access-direction">Contact<br><a href="mailto:scene_reservation@npo-yui.com">scene_reservation@npo-yui.com</a></p>
-                        </div>
-                        <a href="https://www.google.com/maps?cid=9849888382189316459" target="_blank" rel="noopener" class="btn-outline-subtle">Open in Google Maps</a>
-                    </div>
-
-                    <div class="access-map">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3246.543026338573!2d133.5350!3d35.3920!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3556885366453959%3A0xc6657c66705600c0!2z44CSNjg5LTMzMTgg6bOl5Y-W55yM6KW_5L-v6YKh5aSn5bGx55S65aSn5bGx!5e0!3m2!1sja!2sjp!4v1703162700000!5m2!1sja!2sjp"
-                            width="100%"
-                            height="100%"
-                            style="border:0; width:100%; height:100%;"
-                            allowfullscreen=""
-                            loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade"
-                            title="scène location - Daisen, Tottori">
-                        </iframe>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="wrap footer-inner">
-            <div>
-                <span class="footer-brand">scène<span class="name-tag"><span class="sr-only"> | </span>Restaurant &amp; Stay</span></span>
-                <p class="footer-tagline">A cuisine-first restaurant in the forest of Daisen</p>
-            </div>
-            <nav class="footer-nav" aria-label="Footer navigation">
-                <a href="#concept">Concept</a>
-                <a href="#cuisine">Cuisine</a>
-                <a href="#rooms">Rooms</a>
-                <a href="#faq">FAQ</a>
-                <a href="#contact">Contact</a>
-                <a href="./en/guides/daisen-area-guide.html">Area Guide</a>
-            </nav>
-            <div class="footer-copy">© scène | Restaurant &amp; Stay</div>
-        </div>
-    </footer>
-
-    <div class="cta-fixed-wrap">
-        <a href="https://www.tablecheck.com/ja/scene-sanin" target="_blank" class="cta-fixed cta-dining" rel="noopener" aria-label="Reserve Dining - TableCheck">
-            <span class="cta-main">Reserve Dining</span>
-            <span class="cta-sub">TableCheck</span>
-        </a>
-        <a href="https://airhost128803.airhost.co/en" target="_blank" class="cta-fixed cta-stay" rel="noopener" aria-label="Check Availability - Official Booking">
-            <span class="cta-main">Room Availability</span>
-            <span class="cta-sub">Book a Stay</span>
-        </a>
-    </div>
-
-    <div class="modal-overlay" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-        <div class="modal-content">
-            <button class="modal-close" aria-label="Close">×</button>
-            <div id="modalBody"></div>
-        </div>
-    </div>
-
-    <script src="./assets/js/script.js"></script>
+<footer class="footer">
+  <p class="footer-brand">scène<small>Restaurant &amp; Stay</small></p>
+  <p>A cuisine-first restaurant in the forest of Daisen</p>
+  <nav aria-label="Footer navigation"><a href="#cuisine">Cuisine</a><a href="#menu">Menu &amp; courses</a><a href="#concept">Concept</a><a href="#rooms">Rooms</a><a href="#news">News</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#access">Access</a><a href="./en/guides/daisen-area-guide.html">Area guide</a></nav>
+  <p class="footer-copy">© scène | Restaurant &amp; Stay</p>
+</footer>
+<div class="cta-fixed"><a class="btn-stone" href="https://www.tablecheck.com/en/scene-sanin" target="_blank" rel="noopener">Reserve dining</a><a class="btn-dark" href="https://airhost128803.airhost.co/en" target="_blank" rel="noopener">Rooms</a></div>
+<div class="modal-overlay" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-content"><button class="modal-close" aria-label="Close">Close</button><div id="modalBody"></div></div></div>
+<script src="./assets/js/script.js"></script>
 </body>
 </html>
