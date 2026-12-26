@@ -168,8 +168,10 @@ details[open]>summary::after{transform:none}
 .acc-main dt{font-weight:700;white-space:nowrap}
 .acc-links a{display:block;width:fit-content;margin-bottom:8px}
 .winter{padding-right:var(--m)}
-.winter img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.winter h3{margin:24px 0 10px}
+.park svg{display:block;width:100%;height:auto;font-family:var(--go)}
+.park svg.park-s{display:none}
+@media(min-width:900px) and (max-width:1239px),(max-width:599px){.park svg.park-w{display:none}.park svg.park-s{display:block}}
+.winter h3{margin:40px 0 10px}
 .map iframe{display:block;width:100%;height:420px;border:0;filter:grayscale(1) contrast(.92)}
 
 /* お知らせ・質問・問い合わせ */
@@ -294,7 +296,7 @@ details[open]>summary::after{transform:none}
   .acc-main{padding:0 var(--m)}
   .acc-main dl{display:block}.acc-main dd{margin-bottom:14px}
   .winter{padding:56px 0 0}
-  .winter h3,.winter p{padding:0 var(--m)}
+  .winter h3,.winter p,.park figcaption{padding:0 var(--m)}
   .map iframe{height:320px}
   .plain{display:block}.plain h2{margin-bottom:20px}
   .list-row{display:block}.list-row span{display:block}
