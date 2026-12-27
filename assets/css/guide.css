@@ -211,3 +211,30 @@ html[lang="en"] .g-list{grid-template-columns:1fr}
 .g-map.lm-kagi .dn>span{left:12px;top:-9px}
 html[lang="en"] .lm-kagi .dn>span{white-space:normal;width:84px}
 }
+/* 僧兵コース・大山登山・松江と出雲と鳥取 */
+.g-map.lm .rn :is(b,i){font-weight:500;font-size:15px}
+.g-sub p,.g-two .g-s p{text-align:left!important}
+.g-map.lm .dn>span{left:-26px;top:9px}
+.g-map.lm .tp>span{left:-34px;bottom:6px}
+.lm-sohei .mu>span{top:-32px}
+.g-map.lm .tp2>span{right:-16px;bottom:9px;text-align:right}
+.g-map.lm .cu>span{left:0;bottom:9px;transform:translateX(-50%);text-align:center}
+.lm-sohei .gy>span{top:-23px}
+.lm-tozan .en>span{right:auto;left:-44px;top:10px;text-align:left}
+.lm-tozan .ut>span{right:-12px;top:10px}
+.lm-wide .iz>span{top:4px;left:9px}
+.g-w+.g-sub{margin-top:20px}.g-sub+.g-sub{margin-top:8px}
+.g-s h3 small{font-size:15px;font-weight:700;margin-left:.8em;white-space:nowrap;font-feature-settings:normal}
+.g-w2{margin-top:44px;scroll-margin-top:104px}
+.g-far{margin-top:56px;scroll-margin-top:104px}.g-s h3.big{font-size:29px;line-height:1.35;margin:0 0 14px}
+.g h3 .n{font-weight:700}
+html[lang="en"] .lm-yonago .pt[style*="--sx:85.5%"]>span{left:auto;right:-6px;top:8px}
+@media(max-width:700px){
+.g-map.lm .rn :is(b,i){font-size:12px}
+.g-map.lm .dn>span{left:-22px;top:6px}.g-map.lm .tp>span{left:-26px;bottom:4px}.lm-sohei .mu>span{top:-26px}.g-map.lm .tp2>span{right:-12px;bottom:6px}.g-map.lm .cu>span{bottom:6px}
+html:not([lang="ja"]) .lm-yonago .pt[style*="--sx:66.33%"]>span{left:auto;right:9px}
+html[lang="en"] .lm-sakai .sea{margin-top:-11px}
+.lm-sohei .gy>span{top:-19px}
+.lm-tozan .en>span{left:-34px;top:7px}.lm-tozan .ut>span{right:-10px;top:7px}
+.g-s h3.big{font-size:25px}.g-s h3 small{font-size:14px;margin-left:.6em}.g-w2,.g-far{margin-top:40px;scroll-margin-top:84px}
+}
