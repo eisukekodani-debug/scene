@@ -160,7 +160,7 @@ details[open]>summary::after{transform:none}
 
 /* アクセス */
 .access{padding-top:var(--gap)}
-.acc-photo img{width:100%;height:min(74vw,86vh);object-fit:cover;object-position:50% 62%}
+.acc-photo img{width:100%;height:min(74vw,86vh);object-fit:cover;object-position:50% 100%}
 .acc-grid{display:grid;grid-template-columns:54fr 46fr;padding:clamp(56px,6vw,96px) 0}
 .acc-main{padding:0 clamp(28px,4.4vw,72px) 0 var(--m)}
 .addr{font-size:18px;margin:26px 0 30px}
