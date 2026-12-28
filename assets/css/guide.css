@@ -97,10 +97,8 @@ body.article-body .noise-overlay,body.article-body .vertical-mark{display:none}
 @media(min-width:961px){body.article-body .cta-fixed-wrap{display:none}}
 @media(max-width:1279px){.g-hd,.g-end{padding-left:40px;padding-right:40px}.g-paper{padding-left:40px;padding-right:40px}.g-about{margin-left:-40px;margin-right:-40px;padding-left:40px;padding-right:40px}.g-head h1{font-size:min(var(--h1,64px),64px)}.g-lead{width:min(400px,42vw)}.g-map h2{font-size:24px;top:18px;right:22px}.g .g-map h2 small{font-size:13px;margin-top:2px}.g-cols{column-gap:48px}}
 @media(max-width:960px){.g-cols{grid-template-columns:minmax(0,1fr)}.g-toc{display:none}.g-head h1{font-size:min(var(--h1,50px),50px)}
-body.article-body .cta-fixed-wrap{display:flex;left:0;right:0;bottom:0;flex-direction:row;gap:0;width:auto;padding:0 0 env(safe-area-inset-bottom);background:#111}
-/* iPhoneのSafariで帯が浮いたとき、下から本文が見えないように埋める */
-body.article-body .cta-fixed-wrap::after{content:"";position:absolute;left:0;right:0;top:100%;height:120px;background:#111;pointer-events:none}
-body.article-body .cta-fixed{flex:1;width:auto;min-width:0;margin:0;padding:17px 6px;text-align:center}body.article-body .cta-fixed.cta-stay{background:#111}body.article-body .cta-sub{display:none}}
+body.article-body .cta-fixed-wrap{display:flex;left:12px;right:12px;bottom:16px;flex-direction:row;gap:0;width:auto;padding:0;box-shadow:0 0 0 1px #111,0 0 0 2px #fff,0 6px 24px rgba(0,0,0,.35)}
+body.article-body .cta-fixed{flex:1;width:auto;min-width:0;margin:0;padding:15px 6px;border:0;text-align:center}body.article-body .cta-fixed.cta-stay{background:#111}body.article-body .cta-sub{display:none}}
 @media(max-width:700px){
 .g-head{min-height:0}.g-hd{padding:96px 20px 30px}.g-head .breadcrumb{margin-bottom:22px;font-size:12px}
 .g-head h1{font-size:var(--h1m,47px);line-height:1.2;margin:0 0 20px -2px}.g-lead{width:auto;font-size:16px;line-height:1.8}

@@ -303,10 +303,9 @@ details[open]>summary::after{transform:none}
   .faq-a{padding-right:0}
   .modal-content{padding:16px 24px 40px}
   .footer{padding-bottom:110px}
-  .cta-fixed{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:3fr 2fr;padding-bottom:env(safe-area-inset-bottom);background:var(--kage)}
-  .cta-fixed a{min-height:56px;padding:0 8px}
-  /* iPhoneのSafariで帯が浮いたとき、下から本文が見えないように埋める */
-  .cta-fixed::after{content:"";position:absolute;left:0;right:0;top:100%;height:120px;background:var(--kage);pointer-events:none}
+  /* 画面の端から離して置く。iPhoneのブラウザが固定表示を上へずらしても、浮いたボタンとして見える */
+  .cta-fixed{position:fixed;left:12px;right:12px;bottom:16px;z-index:40;display:grid;grid-template-columns:3fr 2fr;box-shadow:0 0 0 1px var(--ishi),0 6px 24px rgba(0,0,0,.55)}
+  .cta-fixed a{min-height:52px;padding:0 8px}
   .btn-dark{background:#000}
 }
 @media(min-width:600px) and (max-width:899px){
